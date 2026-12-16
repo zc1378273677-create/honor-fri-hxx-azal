@@ -1,0 +1,116 @@
+{
+  "references": {
+    "dsdt": [
+      [
+        "0x5a8",
+        "5f 54 5f 31 0a 03 53 43 4d 44 4d 50 38 30"
+      ],
+      [
+        "0x5be",
+        "5f 54 5f 31 0a 04 53 43 4d 44 4d 50 38 30"
+      ],
+      [
+        "0x5d4",
+        "5f 54 5f 31 0a 05 53 43 4d 44 4d 50 38 30"
+      ],
+      [
+        "0x762",
+        "0a f1 60 14 47 06 53 43 4d 44 08 57 43 4d"
+      ]
+    ],
+    "SSDT13": [
+      [
+        "0xcee",
+        "64 53 43 4d 49 20 53 43 4d 44 20 44 53 50"
+      ],
+      [
+        "0xe60",
+        "49 70 44 43 4d 44 53 43 4d 44 70 44 53 4d"
+      ]
+    ],
+    "SSDT17": [
+      [
+        "0x45a",
+        "38 30 08 01 15 5c 53 43 4d 44 08 00 15 5c"
+      ],
+      [
+        "0x133b",
+        "5f 54 5f 32 0a 07 53 43 4d 44 4d 50 38 30"
+      ]
+    ]
+  },
+  "hashes": {
+    "dsdt.dat": "55276683559ee4a4b210cfb526f5e8f4e5822169e8c5fb71a67e2ee8e487d287",
+    "SSDT1.dat": "d4e2be3960334fb576dee484d1d43131441690cebc934ed5d6cd84ecddc0d1dd",
+    "SSDT2.dat": "8f19bb57db722de99c7249b5f5c2f398bb6216f9d11eb99873fa0ef35cdf7f72",
+    "SSDT3.dat": "46004f604a3d8bbfc4bcfb7e64aabd69ea5ec3bcd162be0e9fdf58944b253e21",
+    "SSDT4.dat": "77166a72a2c9a8f36878d24c8df372bbf8c3d3aeea6e39c7f778163018d82056",
+    "SSDT5.dat": "1c7034a8c048c52fefbace8feb6b9c462a24ce1bc0b9b8522810d341a03357af",
+    "SSDT6.dat": "4a43437effc52840d17e91fb3bc71fdf5f3dfa6a68fed7a13ca356e7938b1e29",
+    "SSDT7.dat": "30c081b24efbfdfe3d895556685162cc59d5dd9061737c46d3c0dabbbf1875ae",
+    "SSDT8.dat": "b020f9cb0d9408d9c86b8131967f0e5647092fb366534699a8aaf0efde6e2200",
+    "SSDT9.dat": "eaeea47ad0b7dca1e57bb700ae9792bf05b76d08745622fed7df7c8e44200d6e",
+    "SSDT10.dat": "3a79081db0f12086147e4f7ac863e486c1feca7e9347c33e0ff212a6e213b93d",
+    "SSDT11.dat": "5d560eae048ac870a48693d6d37e35b4d6a427fe284c0af562667892b9ec471b",
+    "SSDT12.dat": "53dc222dad9766e479705e4c8718eee6e54a6d693f126fde890ac324c2e1a4e8",
+    "SSDT13.dat": "94e5e29eeef07fd84502e981038fdd22ace2b804bfd04d2c40ecdd69b7c67674",
+    "SSDT14.dat": "40e22c1c5cebb0540e614fc9792f9cd0d5fe30bad477bc09555753b6a0f2ec2c",
+    "SSDT15.dat": "2f8eae9c24da8dba95771303331132a6e855360e2dd767243c6cfb5479680ce5",
+    "SSDT16.dat": "e5774a390305f9363fa87f2f564dbb490ad417b7008aa0649ba6acba4b4d646b",
+    "SSDT17.dat": "6393ade23fbd37f076ce869405e221cd38984675415f8278f450101aa41ed6cb",
+    "SSDT18.dat": "6f17b75428f651666877dde7a2dd0dc8ecc83dcdd500fd8a5c1d6b256575fcbb",
+    "SSDT19.dat": "6e257533a2855ce433457c2d385c7032bb608e2af06054d76886b2fb2765e16b",
+    "SSDT20.dat": "02010df28f9a19d8d3a91b3559f9ba34933461dd7330cf760aa39a8289a873c9",
+    "SSDT21.dat": "b5aa93a5eb7b0d22429340402c843ee525e874a9f213bb6c42cc74fa9fe70d68",
+    "SSDT22.dat": "ef4d776d5ffb682e0d0a30ded7e1fa4c1cfc145938066f14056bed47c5b6a212",
+    "SSDT23.dat": "5aaa1f2d7c066441e9a7d2838c10a1789fc72e30757e61587abe699133ea6316",
+    "SSDT24.dat": "a5ecd0900318042f16251b0c2b3c8cfd03bf3ca6d0fd4e23827d82eda03ab3f8",
+    "SSDT25.dat": "b8a05de8a714f7f4082c96ecc3b70259aafa0f5a38b9ef9906bb5c046c693e6f"
+  },
+  "results": {
+    "stock": [
+      "ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)",
+      "ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)",
+      "Firmware Error (ACPI): Could not resolve symbol [\\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)",
+      "ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)",
+      "Firmware Error (ACPI): Could not resolve symbol [\\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)",
+      "ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)",
+      "\\SCMD Method       <addr> 011 Args 0 Len 0000 Aml (nil)",
+      "\\AOD.AM05 Method       <addr> 011 Args 1 Len 0042 Aml <addr>",
+      "\\_SB.WMI1.WMAA Method       <addr> 007 Args 3 Len 07D6 Aml <addr>",
+      "\\AOD.WMAA Method       <addr> 011 Args 3 Len 00A6 Aml <addr>",
+      "ACPI Error: 7 (0x7) Outstanding cache allocations (20260930/uttrack-764)"
+    ],
+    "azal": [
+      "ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)",
+      "ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)",
+      "\\SCMD Method       <addr> 011 Args 0 Len 0000 Aml (nil)",
+      "\\AOD.AM05 Method       <addr> 011 Args 1 Len 0042 Aml <addr>",
+      "\\_SB.WMI1.WMAA Method       <addr> 007 Args 3 Len 07D6 Aml <addr>",
+      "\\AOD.WMAA Method       <addr> 011 Args 3 Len 00A6 Aml <addr>",
+      "\\_SB.PCI0.GP17.AZAL Device       <addr> 001",
+      "ACPI Error: 7 (0x7) Outstanding cache allocations (20260930/uttrack-764)"
+    ],
+    "field": [
+      "Firmware Error (ACPI): Could not resolve symbol [\\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)",
+      "ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)",
+      "Firmware Error (ACPI): Could not resolve symbol [\\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)",
+      "ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)",
+      "\\SCMD Method       <addr> 001 Args 0 Len 0060 Aml <addr>",
+      "\\ZCMD RegionField  <addr> 011 Rgn [AODE] Off 660 Len 20 Acc 01",
+      "\\AOD.AM05 Method       <addr> 011 Args 1 Len 0042 Aml <addr>",
+      "\\_SB.WMI1.WMAA Method       <addr> 007 Args 3 Len 07D6 Aml <addr>",
+      "\\AOD.WMAA Method       <addr> 011 Args 3 Len 00A6 Aml <addr>",
+      "ACPI Error: 4 (0x4) Outstanding cache allocations (20260930/uttrack-764)"
+    ],
+    "combined": [
+      "\\SCMD Method       <addr> 001 Args 0 Len 0060 Aml <addr>",
+      "\\ZCMD RegionField  <addr> 011 Rgn [AODE] Off 660 Len 20 Acc 01",
+      "\\AOD.AM05 Method       <addr> 011 Args 1 Len 0042 Aml <addr>",
+      "\\_SB.WMI1.WMAA Method       <addr> 007 Args 3 Len 07D6 Aml <addr>",
+      "\\AOD.WMAA Method       <addr> 011 Args 3 Len 00A6 Aml <addr>",
+      "\\_SB.PCI0.GP17.AZAL Device       <addr> 001",
+      "ACPI Error: 4 (0x4) Outstanding cache allocations (20260930/uttrack-764)"
+    ]
+  }
+}

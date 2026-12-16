@@ -1,0 +1,251 @@
+[
+  {
+    "case": [
+      "stock",
+      "787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": false,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM"
+    ],
+    "last": [
+      "Final data object initialization: Namespace contains 3349 (0xD15) objects",
+      "Evaluating \\_SB.PEP._DSM"
+    ]
+  },
+  {
+    "case": [
+      "stock",
+      "ec787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v02",
+      "787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": false,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM"
+    ],
+    "last": [
+      "Final data object initialization: Namespace contains 3376 (0xD30) objects",
+      "Evaluating \\_SB.PEP._DSM"
+    ]
+  },
+  {
+    "case": [
+      "v02",
+      "ec787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "rename",
+      "787"
+    ],
+    "status": 0,
+    "returns": 1,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM",
+      "Evaluation of \\_SB.PEP._DSM returned object <address>, external buffer length 18",
+      "[Integer] = 0000000000000000",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "rename",
+      "ec787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v03",
+      "787"
+    ],
+    "status": 0,
+    "returns": 1,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM",
+      "Evaluation of \\_SB.PEP._DSM returned object <address>, external buffer length 18",
+      "[Integer] = 0000000000000000",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v03",
+      "ec787"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v03",
+      "77"
+    ],
+    "status": 0,
+    "returns": 1,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM",
+      "Evaluation of \\_SB.PEP._DSM returned object <address>, external buffer length 18",
+      "[Integer] = 0000000000000000",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v03",
+      "87"
+    ],
+    "status": 0,
+    "returns": 1,
+    "wobe_timeout": false,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PEP._DSM",
+      "Evaluation of \\_SB.PEP._DSM returned object <address>, external buffer length 18",
+      "[Integer] = 0000000000000000",
+      "Evaluating \\_SB.PEP._DSM",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WIBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  },
+  {
+    "case": [
+      "v03",
+      "ec77"
+    ],
+    "status": 0,
+    "returns": 0,
+    "wobe_timeout": true,
+    "evidence": [
+      "ACPI: 26 ACPI AML tables successfully acquired and loaded",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "Evaluating \\_SB.PCI0.LPC0.EC0.UPHK",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "Evaluation of \\_SB.PCI0.LPC0.EC0.UPHK failed with status AE_AML_LOOP_TIMEOUT"
+    ],
+    "last": []
+  }
+]

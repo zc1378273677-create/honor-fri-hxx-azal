@@ -1,0 +1,16 @@
+File appears to be binary: found 17053 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file /home/zc/Project/HONOR Linux Suspend Fix/offline/tmpe4ftkti3/minimal.aml, Length 0x112FA (70394) bytes
+ACPI: DSDT 0x0000000000000000 0112FA (v02 HONOR  EDK2     00000002 ACPI 00040000)
+Pass 1 parse of [DSDT]
+Pass 2 parse of [DSDT]
+Parsing Deferred Opcodes (Methods/Buffers/Packages/Regions)
+
+Parsing completed
+
+Intel ACPI Component Architecture
+ASL+ Optimizing Compiler/Disassembler version 20260930
+Copyright (c) 2000 - 2026 Intel Corporation
+
+Disassembly completed
+ASL Output:    /home/zc/Project/HONOR Linux Suspend Fix/offline/tmpe4ftkti3/minimal.dsl - 422649 bytes

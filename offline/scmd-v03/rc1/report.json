@@ -1,0 +1,132 @@
+{
+  "input": "c9e8ea7e38bd9440cc0f30de61af39bdb8455e64ea6d09b0a698c4e8c020f281",
+  "candidate": "a28d3d4d06ae50014f3a252c1c59fa59b45a21755f80a8bb4b92ec6f5c62b450",
+  "delta_offsets": [
+    4,
+    5,
+    9,
+    24,
+    1448,
+    1470,
+    1492,
+    1890
+  ],
+  "size": 70413,
+  "SSDT_sha256": [
+    "d4e2be3960334fb576dee484d1d43131441690cebc934ed5d6cd84ecddc0d1dd",
+    "8f19bb57db722de99c7249b5f5c2f398bb6216f9d11eb99873fa0ef35cdf7f72",
+    "46004f604a3d8bbfc4bcfb7e64aabd69ea5ec3bcd162be0e9fdf58944b253e21",
+    "77166a72a2c9a8f36878d24c8df372bbf8c3d3aeea6e39c7f778163018d82056",
+    "1c7034a8c048c52fefbace8feb6b9c462a24ce1bc0b9b8522810d341a03357af",
+    "4a43437effc52840d17e91fb3bc71fdf5f3dfa6a68fed7a13ca356e7938b1e29",
+    "30c081b24efbfdfe3d895556685162cc59d5dd9061737c46d3c0dabbbf1875ae",
+    "b020f9cb0d9408d9c86b8131967f0e5647092fb366534699a8aaf0efde6e2200",
+    "eaeea47ad0b7dca1e57bb700ae9792bf05b76d08745622fed7df7c8e44200d6e",
+    "3a79081db0f12086147e4f7ac863e486c1feca7e9347c33e0ff212a6e213b93d",
+    "5d560eae048ac870a48693d6d37e35b4d6a427fe284c0af562667892b9ec471b",
+    "53dc222dad9766e479705e4c8718eee6e54a6d693f126fde890ac324c2e1a4e8",
+    "94e5e29eeef07fd84502e981038fdd22ace2b804bfd04d2c40ecdd69b7c67674",
+    "40e22c1c5cebb0540e614fc9792f9cd0d5fe30bad477bc09555753b6a0f2ec2c",
+    "2f8eae9c24da8dba95771303331132a6e855360e2dd767243c6cfb5479680ce5",
+    "e5774a390305f9363fa87f2f564dbb490ad417b7008aa0649ba6acba4b4d646b",
+    "6393ade23fbd37f076ce869405e221cd38984675415f8278f450101aa41ed6cb",
+    "6f17b75428f651666877dde7a2dd0dc8ecc83dcdd500fd8a5c1d6b256575fcbb",
+    "6e257533a2855ce433457c2d385c7032bb608e2af06054d76886b2fb2765e16b",
+    "02010df28f9a19d8d3a91b3559f9ba34933461dd7330cf760aa39a8289a873c9",
+    "b5aa93a5eb7b0d22429340402c843ee525e874a9f213bb6c42cc74fa9fe70d68",
+    "ef4d776d5ffb682e0d0a30ded7e1fa4c1cfc145938066f14056bed47c5b6a212",
+    "5aaa1f2d7c066441e9a7d2838c10a1789fc72e30757e61587abe699133ea6316",
+    "a5ecd0900318042f16251b0c2b3c8cfd03bf3ca6d0fd4e23827d82eda03ab3f8",
+    "b8a05de8a714f7f4082c96ecc3b70259aafa0f5a38b9ef9906bb5c046c693e6f"
+  ],
+  "namespace": [
+    "\\_SB.SCMD Method       <addr> 001 Args 0 Len 0005 Aml <addr>",
+    "\\SCMD RegionField  <addr> 011 Rgn [AODE] Off 660 Len 20 Acc 01",
+    "\\ZCMD Method       <addr> 001 Args 0 Len 0060 Aml <addr>",
+    "\\_SB.PCI0.GP17.AZAL Device       <addr> 001",
+    "ACPI Error: 4 (0x4) Outstanding cache allocations (20260930/uttrack-764)"
+  ],
+  "intact_single_7": [
+    [
+      "7",
+      34
+    ]
+  ],
+  "isolated_two_cycles": [
+    [
+      "3",
+      0
+    ],
+    [
+      "7",
+      34
+    ],
+    [
+      "5",
+      0
+    ],
+    [
+      "6",
+      0
+    ],
+    [
+      "8",
+      0
+    ],
+    [
+      "4",
+      0
+    ],
+    [
+      "3",
+      0
+    ],
+    [
+      "7",
+      34
+    ],
+    [
+      "5",
+      0
+    ],
+    [
+      "6",
+      0
+    ],
+    [
+      "8",
+      0
+    ],
+    [
+      "4",
+      0
+    ]
+  ],
+  "negative_no_forward": [
+    [
+      "3",
+      0
+    ],
+    [
+      "7",
+      0
+    ],
+    [
+      "5",
+      0
+    ],
+    [
+      "6",
+      0
+    ],
+    [
+      "8",
+      0
+    ],
+    [
+      "4",
+      0
+    ]
+  ],
+  "simulated_wmi": "two fields matched; no firmware command issued on host"
+}

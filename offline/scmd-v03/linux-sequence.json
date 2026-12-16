@@ -1,0 +1,218 @@
+{
+  "v03-isolated": {
+    "code": 0,
+    "rows": [
+      {
+        "fn": "3",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 1,
+        "RCMD": 8,
+        "WCMD": 8
+      },
+      {
+        "fn": "5",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "6",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "4",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "diagnostics": [
+      "ACPI Error: 5 (0x5) Outstanding cache allocations (20260930/uttrack-764)"
+    ]
+  },
+  "no-forward": {
+    "code": 0,
+    "rows": [
+      {
+        "fn": "3",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "5",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "6",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "4",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "diagnostics": [
+      "ACPI Error: 5 (0x5) Outstanding cache allocations (20260930/uttrack-764)"
+    ]
+  },
+  "v02-isolated": {
+    "code": 0,
+    "rows": [
+      {
+        "fn": "3",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": false,
+        "zero": false,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "diagnostics": []
+  },
+  "v03-intact": {
+    "code": 0,
+    "rows": [
+      {
+        "fn": "3",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 1,
+        "RCMD": 8,
+        "WCMD": 8
+      },
+      {
+        "fn": "5",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "6",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "8",
+        "returned": false,
+        "zero": false,
+        "timeout": true,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "4",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "diagnostics": [
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: Aborting method \\_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)",
+      "ACPI Error: AE_AML_LOOP_TIMEOUT, while executing \\_SB.PEP._DSM from AML Debugger (20260930/dbexec-196)",
+      "Evaluation of \\_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT",
+      "ACPI Error: 18 (0x12) Outstanding cache allocations (20260930/uttrack-764)"
+    ]
+  }
+}

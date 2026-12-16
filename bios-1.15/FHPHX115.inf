@@ -1,0 +1,61 @@
+[Version]
+Signature   = "$WINDOWS NT$"
+Provider    = %Provider%
+Class       = Firmware
+ClassGuid   = {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+DriverVer   = 03/05/2025,0.1.1.5
+CatalogFile = FHPHX115.cat
+PnpLockdown = 1 
+
+[Manufacturer]
+%MfgName% = Firmware,NTx86,NTamd64
+
+[Firmware.NTx86]
+%FirmwareDesc% = Firmware_Install,UEFI\RES_{800fc609-6220-423f-b798-cc9ac1d482e3}
+
+[Firmware.NTamd64]
+%FirmwareDesc% = Firmware_Install,UEFI\RES_{800fc609-6220-423f-b798-cc9ac1d482e3}
+
+[Firmware_Install.NT]
+CopyFiles = Firmware_CopyFiles
+
+[Firmware_CopyFiles]
+FHPHX115.BIN
+
+[Firmware_Install.NT.Hw]
+AddReg = Firmware_AddReg
+
+[Firmware_AddReg]
+HKR,,FirmwareId,,{800fc609-6220-423f-b798-cc9ac1d482e3}
+HKR,,FirmwareVersion,%REG_DWORD%,0x00010015
+HKR,,FirmwareFilename,,FHPHX115.BIN
+
+[SourceDisksNames]
+1 = %DiskName%
+
+[SourceDisksFiles]
+FHPHX115.BIN = 1 
+
+[DestinationDirs]
+DefaultDestDir = %DIRID_WINDOWS%,Firmware; %SystemRoot%\Firmware
+
+[Strings]
+; localizable
+Provider     = "HONOR"
+MfgName      = "HONOR"
+FirmwareDesc = "HONOR System Firmware" 
+DiskName     = "Firmware Update"
+
+; non-localizable
+DIRID_WINDOWS = 10
+REG_DWORD     = 0x00010001
+
+;Note: 
+;1 DriverVer must be mm/dd/year, XX.YY.ZZ.TT 
+;XX: major number, the same value as SMBIOS type 0 offset 14 
+;YY: Minor number, the same value as SMBIOS type 0 offset 15 
+;ZZ: 00, for normal BIOS use, if XXXXXX require a special for special area. This field may 
+;be used to identify the special BIOS. 
+;TT: test version number. For normal BIOS, it must be 00. 
+;2 RES_GUID must be product unique GUID 
+;3 cat file, inf file and binary file must follow XXXXXX BIOS naming rule 

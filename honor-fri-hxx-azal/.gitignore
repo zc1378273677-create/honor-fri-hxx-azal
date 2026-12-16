@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+!/azal.py
+!/bls.py
+!/audio_cycle.py
+!/audio_probe.py
+!/test_azal.py
+!/test_bls.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
+!/.github/ISSUE_TEMPLATE.md

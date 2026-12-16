@@ -1,0 +1,295 @@
+SSDT13.dat SHA256 94e5e29eeef07fd84502e981038fdd22ace2b804bfd04d2c40ecdd69b7c67674 
+Decoded FOMB bytes 17772 SHA256 a56d1335b2286b900ed5e38ab2905275601dca6251d14698e8544de85a32371b
+5548 guid 
+5560 {ABBC0F63-8EA1-11d1-00A0-C90629100000} 
+5668 Value 
+5704 WmiDataId 
+5744 read 
+5776 write 
+5808 Description 
+5856 CIMTYPE 
+5872 uint32 
+5908 Current 
+5948 WmiDataId 
+5988 read 
+6020 write 
+6052 Description 
+6076 Current 
+6108 CIMTYPE 
+6124 uint32 
+6160 Min 
+6192 WmiDataId 
+6232 read 
+6264 write 
+6296 Description 
+6320 Min 
+6344 CIMTYPE 
+6360 uint32 
+6396 Max 
+6428 WmiDataId 
+6468 read 
+6500 write 
+6532 Description 
+6556 Max 
+6580 CIMTYPE 
+6596 uint32 
+6632 Stepping 
+6676 WmiDataId 
+6716 read 
+6748 write 
+6780 Description 
+6804 Stepping 
+6840 CIMTYPE 
+6856 uint32 
+6892 __CLASS 
+6908 GetMinMaxSteppingPackage 
+6980 __NAMESPACE 
+7004 root\default 
+7084 WMI 
+7112 Locale 
+7128 MS\0x409 
+7164 Description 
+7188 This class contains the definition of RMP data 
+7300 guid 
+7312 {ABBC0F66-8EAA-11d1-00A0-C90629100000} 
+7420 IsRmpAvailable 
+7476 WmiDataId 
+7516 read 
+7548 write 
+7580 Description 
+7604 Is RMP available 
+7656 CIMTYPE 
+7672 uint8 
+7704 NumberOfProfiles 
+7764 WmiDataId 
+7804 read 
+7836 write 
+7868 Description 
+7892 Number of RMP Profiles 
+7956 CIMTYPE 
+7972 uint8 
+8004 IsProfileEnable 
+8060 WmiDataId 
+8100 read 
+8132 write 
+8164 Description 
+8188 Basic Info : Profile Enable State in RMP SPD  
+8296 MAX 
+8324 CIMTYPE 
+8340 uint8 
+8372 MemoryClock 
+8420 WmiDataId 
+8460 read 
+8492 write 
+8524 Description 
+8548 Basic Info : Profile Memory Clock units MHz 
+8652 MAX 
+8680 CIMTYPE 
+8696 uint16 
+8732 CASLatency 
+8780 WmiDataId 
+8820 read 
+8852 write 
+8884 Description 
+8908 Basic Info : CAS Latency in CLK 
+8988 MAX 
+9016 CIMTYPE 
+9032 uint16 
+9068 Data 
+9104 WmiDataId 
+9144 read 
+9176 write 
+9208 Description 
+9232 RMP SPD Data 
+9276 MAX 
+9304 CIMTYPE 
+9320 uint8 
+9352 __CLASS 
+9368 RMPPackage 
+9412 __NAMESPACE 
+9436 root\default 
+9516 WMI 
+9544 Dynamic 
+9580 Provider 
+9600 WmiProv 
+9632 Locale 
+9648 MS\0x409 
+9684 Description 
+9708 Class to Query/Set a CLKValue 
+9784 guid 
+9796 {ABBC0F6a-8EA1-11d1-00A0-C90629100000} 
+9904 InstanceName 
+9956 key 
+9984 read 
+10016 CIMTYPE 
+10032 string 
+10068 Active 
+10108 read 
+10140 CIMTYPE 
+10156 boolean 
+10192 __CLASS 
+10208 AMD_ACPI 
+10248 __NAMESPACE 
+10272 root\default 
+10328 QueryVersion 
+10420 version 
+10460 out 
+10488 Description 
+10512 version 
+10572 CIMTYPE 
+10588 uint32 
+10624 __CLASS 
+10640 __PARAMETERS 
+10700 WmiMethodId 010000002c000000
+10744 Implemented 
+10788 read 
+10820 write 
+10852 Description 
+10876 Get version 
+10920 Init 
+10996 status 
+11036 out 
+11064 Description 
+11088 status 
+11148 CIMTYPE 
+11164 uint8 
+11196 __CLASS 
+11212 __PARAMETERS 
+11272 WmiMethodId 020000002c000000
+11316 Implemented 
+11360 read 
+11392 write 
+11424 Description 
+11448 WMI function init. 
+11508 GetObjectID 
+11596 pack 
+11632 out 
+11660 Description 
+11684 Get BIOS support Object ID table 
+11796 CIMTYPE 
+11812 object:OIDPackage 
+11868 __CLASS 
+11884 __PARAMETERS 
+11944 WmiMethodId 030000002c000000
+11988 Implemented 
+12032 read 
+12064 write 
+12096 Description 
+12120 Get BIOS ACPI support function table. 
+12216 Getdvalues 
+12358 Description 
+12382 ID used to identify 
+12464 CIMTYPE 
+12480 uint32 
+12514 __CLASS 
+12530 __PARAMETERS 
+12612 pack 
+12648 out 
+12676 Description 
+12700 status 
+12760 CIMTYPE 
+12776 object:GetdValuesPackage 
+12848 __CLASS 
+12864 __PARAMETERS 
+12924 WmiMethodId 040000002c000000
+12968 Implemented 
+13012 read 
+13044 write 
+13076 Description 
+13100 Bios request data 
+13156 RunCommand 
+13244 Inbuf 
+13304 Description 
+13328 In buffer 
+13364 MAX 
+13418 CIMTYPE 
+13434 uint8 
+13466 __CLASS 
+13482 __PARAMETERS 
+13564 Outbuf 
+13604 out 
+13632 Description 
+13656 Out buffer 
+13724 CIMTYPE 
+13740 object:OutBuffer 
+13796 __CLASS 
+13812 __PARAMETERS 
+13872 WmiMethodId 050000002c000000
+13916 Implemented 
+13960 read 
+13992 write 
+14024 Description 
+14048 Command Run 
+14092 GetMinMaxSteppingValues 
+14258 Description 
+14282 ID used to identify 
+14364 CIMTYPE 
+14380 uint32 
+14414 __CLASS 
+14430 __PARAMETERS 
+14512 pack 
+14548 out 
+14576 Description 
+14600 status 
+14660 CIMTYPE 
+14676 object:GetMinMaxSteppingPackage 
+14760 __CLASS 
+14776 __PARAMETERS 
+14836 WmiMethodId 060000002c000000
+14880 Implemented 
+14924 read 
+14956 write 
+14988 Description 
+15012 Get Min/Max/Stepping values 
+15088 GetDimmSpdData 
+15184 Index 
+15244 Description 
+15268 DIMM Index 
+15332 CIMTYPE 
+15348 uint32 
+15382 __CLASS 
+15398 __PARAMETERS 
+15480 DimmSpdData 
+15528 out 
+15556 Description 
+15580 SPD Data Buffer 
+15656 CIMTYPE 
+15672 object:DimmSpdBuffer 
+15736 __CLASS 
+15752 __PARAMETERS 
+15812 WmiMethodId 070000002c000000
+15856 Implemented 
+15900 read 
+15932 write 
+15964 Description 
+15988 Get DIMM SPD data 
+16044 GetObjectID2 
+16136 pack 
+16172 out 
+16200 Description 
+16224 Get BIOS support Object ID table2 
+16336 CIMTYPE 
+16352 object:OIDPackage 
+16408 __CLASS 
+16424 __PARAMETERS 
+16484 WmiMethodId 080000002c000000
+16528 Implemented 
+16572 read 
+16604 write 
+16636 Description 
+16660 Get BIOS ACPI support function table2. 
+16760 GetRmpData 
+16848 pack 
+16884 out 
+16912 Description 
+16936 Get RMP table 
+17008 CIMTYPE 
+17024 object:RMPPackage 
+17080 __CLASS 
+17096 __PARAMETERS 
+17156 WmiMethodId 090000002c000000
+17200 Implemented 
+17244 read 
+17276 write 
+17308 Description 
+17332 Get RMP table 

@@ -1,0 +1,238 @@
+[
+  [
+    "2026-12-16T10:50:00.054422",
+    "PM: suspend entry (s2idle)"
+  ],
+  [
+    "2026-12-16T10:51:49.768104",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state screen off"
+  ],
+  [
+    "2026-12-16T10:51:49.768141",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\SCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768219",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768282",
+    "  extrace-0174 ex_trace_args         :  f0"
+  ],
+  [
+    "2026-12-16T10:51:49.768345",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768398",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768465",
+    "  extrace-0174 ex_trace_args         :  f8, c7"
+  ],
+  [
+    "2026-12-16T10:51:49.768500",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768565",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.768612",
+    "  extrace-0174 ex_trace_args         :  f1"
+  ],
+  [
+    "2026-12-16T10:51:49.768691",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.769674",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.769837",
+    "  extrace-0174 ex_trace_args         :  f9, 10"
+  ],
+  [
+    "2026-12-16T10:51:49.770071",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770123",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770186",
+    "  extrace-0174 ex_trace_args         :  f2"
+  ],
+  [
+    "2026-12-16T10:51:49.770228",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770267",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770301",
+    "  extrace-0174 ex_trace_args         :  fa, c8"
+  ],
+  [
+    "2026-12-16T10:51:49.770320",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770347",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770376",
+    "  extrace-0174 ex_trace_args         :  f3"
+  ],
+  [
+    "2026-12-16T10:51:49.770429",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770462",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770495",
+    "  extrace-0174 ex_trace_args         :  fb, 10"
+  ],
+  [
+    "2026-12-16T10:51:49.770517",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770536",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770579",
+    "  extrace-0174 ex_trace_args         :  f4"
+  ],
+  [
+    "2026-12-16T10:51:49.770622",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770664",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770691",
+    "  extrace-0174 ex_trace_args         :  fc, 5d"
+  ],
+  [
+    "2026-12-16T10:51:49.770725",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770770",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770815",
+    "  extrace-0174 ex_trace_args         :  f5"
+  ],
+  [
+    "2026-12-16T10:51:49.770850",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770884",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770925",
+    "  extrace-0174 ex_trace_args         :  fd, 63"
+  ],
+  [
+    "2026-12-16T10:51:49.770961",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.770998",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771026",
+    "  extrace-0174 ex_trace_args         :  f6"
+  ],
+  [
+    "2026-12-16T10:51:49.771076",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771118",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771154",
+    "  extrace-0174 ex_trace_args         :  fe, 21"
+  ],
+  [
+    "2026-12-16T10:51:49.771190",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771210",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771246",
+    "  extrace-0174 ex_trace_args         :  f7"
+  ],
+  [
+    "2026-12-16T10:51:49.771286",
+    "  extrace-0138 ex_trace_point        : Method End [\\RCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771312",
+    "  extrace-0138 ex_trace_point        : Method Begin [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771339",
+    "  extrace-0174 ex_trace_args         :  ff, 6b"
+  ],
+  [
+    "2026-12-16T10:51:49.771374",
+    "  extrace-0138 ex_trace_point        : Method End [\\WCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771408",
+    "  extrace-0138 ex_trace_point        : Method End [\\SCMD] execution."
+  ],
+  [
+    "2026-12-16T10:51:49.771449",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state lps0 ms entry"
+  ],
+  [
+    "2026-12-16T10:51:49.771479",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state lps0 entry"
+  ],
+  [
+    "2026-12-16T10:51:49.771929",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state lps0 exit"
+  ],
+  [
+    "2026-12-16T10:51:49.771958",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state lps0 ms exit"
+  ],
+  [
+    "2026-12-16T10:51:49.771995",
+    "ACPI: \\_SB_.PEP_: Successfully transitioned to state screen on"
+  ],
+  [
+    "2026-12-16T10:51:49.785602",
+    "PM: resume devices took 0.470 seconds"
+  ],
+  [
+    "2026-12-16T10:51:49.792375",
+    "PM: suspend exit"
+  ]
+]

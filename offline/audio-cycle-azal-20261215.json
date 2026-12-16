@@ -1,0 +1,118 @@
+{
+  "start": "2026-12-15T23:46:54.200994+08:00",
+  "initial": {
+    "kernel": "7.3.8-300.fc45.x86_64",
+    "bridge": "0000:00:08.1",
+    "bus_decimal": "193",
+    "audio": {
+      "0000:c1:00.1": {
+        "vendor": "0x1002",
+        "device": "0x1640",
+        "class": "0x040300",
+        "revision": "0x00",
+        "firmware_node/path": "\\_SB_.PCI0.GP17.HDAU",
+        "power/runtime_status": "suspended",
+        "power_state": "D3cold",
+        "power/control": "auto",
+        "d3cold_allowed": "1",
+        "driver": "snd_hda_intel",
+        "cards": [
+          "card0"
+        ],
+        "candidate_ADR": "0x1"
+      },
+      "0000:c1:00.5": {
+        "vendor": "0x1022",
+        "device": "0x15e2",
+        "class": "0x048000",
+        "revision": "0x63",
+        "firmware_node/path": "\\_SB_.PCI0.GP17.ACP_",
+        "power/runtime_status": "suspended",
+        "power_state": "D3cold",
+        "power/control": "auto",
+        "d3cold_allowed": "1",
+        "driver": "snd_pci_ps",
+        "cards": [
+          "card2"
+        ],
+        "candidate_ADR": "0x5"
+      },
+      "0000:c1:00.6": {
+        "vendor": "0x1022",
+        "device": "0x15e3",
+        "class": "0x040300",
+        "revision": "0x00",
+        "firmware_node/path": "\\_SB_.PCI0.GP17.AZAL",
+        "power/runtime_status": "suspended",
+        "power_state": "D3cold",
+        "power/control": "auto",
+        "d3cold_allowed": "1",
+        "driver": "snd_hda_intel",
+        "cards": [
+          "card1"
+        ],
+        "candidate_ADR": "0x6"
+      }
+    }
+  },
+  "stream_end_s": 3.082,
+  "observed_s": 13.212,
+  "events": [
+    [
+      0.002,
+      "before",
+      "closed",
+      "suspended",
+      "D3cold",
+      "suspended",
+      "D3cold"
+    ],
+    [
+      0.008,
+      "stream",
+      "closed",
+      "suspended",
+      "D3cold",
+      "suspended",
+      "D3cold"
+    ],
+    [
+      0.111,
+      "stream",
+      "state: RUNNING",
+      "active",
+      "D0",
+      "suspended",
+      "D3cold"
+    ],
+    [
+      3.084,
+      "after",
+      "state: RUNNING",
+      "active",
+      "D0",
+      "suspended",
+      "D3cold"
+    ],
+    [
+      8.146,
+      "after",
+      "closed",
+      "active",
+      "D0",
+      "suspended",
+      "D3cold"
+    ],
+    [
+      9.363,
+      "after",
+      "closed",
+      "suspended",
+      "D3cold",
+      "suspended",
+      "D3cold"
+    ]
+  ],
+  "running_d0": true,
+  "suspended_after": true
+}

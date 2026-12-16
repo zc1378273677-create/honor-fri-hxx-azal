@@ -1,0 +1,107 @@
+{
+  "UPHK_body": [
+    51607,
+    51786
+  ],
+  "original_flags": 8,
+  "forward_flags": 0,
+  "isolated_pass": true,
+  "cases": {
+    "isolated-forward": [
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 1,
+        "RCMD": 8,
+        "WCMD": 8
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 1,
+        "RCMD": 8,
+        "WCMD": 8
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "isolated-no-forward": [
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      },
+      {
+        "fn": "8",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ],
+    "intact-forward": [
+      {
+        "fn": "7",
+        "returned": true,
+        "zero": true,
+        "timeout": false,
+        "ZCMD": 1,
+        "RCMD": 8,
+        "WCMD": 8
+      },
+      {
+        "fn": "8",
+        "returned": false,
+        "zero": false,
+        "timeout": true,
+        "ZCMD": 0,
+        "RCMD": 0,
+        "WCMD": 0
+      }
+    ]
+  }
+}

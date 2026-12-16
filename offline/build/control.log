@@ -1,0 +1,111 @@
+Input file /home/zc/Project/HONOR Linux Suspend Fix/offline/tmpe4ftkti3/control.aml, Length 0x112C8 (70344) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT1.dat, Length 0x8416 (33814) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT2.dat, Length 0x471 (1137) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT3.dat, Length 0xFD0 (4048) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT4.dat, Length 0xF8 (248) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT5.dat, Length 0x3F6A (16234) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT6.dat, Length 0xCDC (3292) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT7.dat, Length 0x634 (1588) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT8.dat, Length 0x13E4 (5092) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT9.dat, Length 0x6B9 (1721) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT10.dat, Length 0x15C0 (5568) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT11.dat, Length 0x2A87 (10887) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT12.dat, Length 0x96E3 (38627) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT13.dat, Length 0x1D35 (7477) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT14.dat, Length 0x799 (1945) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT15.dat, Length 0x8EF (2287) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT16.dat, Length 0x57 (87) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT17.dat, Length 0x13FC (5116) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT18.dat, Length 0x7D5 (2005) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT19.dat, Length 0xF88 (3976) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT20.dat, Length 0x9837 (38967) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT21.dat, Length 0x4FE3 (20451) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT22.dat, Length 0x852 (2130) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT23.dat, Length 0x94E (2382) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT24.dat, Length 0x8D (141) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT25.dat, Length 0xEA5 (3749) bytes
+
+Intel ACPI Component Architecture
+AML Execution/Debug Utility version 20260930
+Copyright (c) 2000 - 2026 Intel Corporation
+
+
+
+ACPI: RSDP 0x00005602ECFF9F60 000024 (v02 Intel )
+ACPI: XSDT 0x000056031A3E4180 0000FC (v00 Intel  AcpiExec 00001001 INTL 20260930)
+ACPI: FACP 0x00005602ECFFA020 000114 (v05 Intel  AcpiExec 00001001 INTL 20260930)
+ACPI: DSDT 0x000056031A3E5190 0112C8 (v02 HONOR  EDK2     00000002 INTL 20260930)
+ACPI: FACS 0x00005602ECFF9F20 000040
+ACPI: SSDT 0x000056031A3F6480 008416 (v02 HONOR  EDK2     00000002 ACPI 00040000)
+ACPI: SSDT 0x000056031A3FE8C0 000471 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000056031A3FED60 000FD0 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000056031A3FFD60 0000F8 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000056031A3FFE80 003F6A (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A403E20 000CDC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A404B30 000634 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A405190 0013E4 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A4065A0 0006B9 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A406C90 0015C0 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A408280 002A87 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A40AD30 0096E3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A414440 001D35 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A4161A0 000799 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A416970 0008EF (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A417290 000057 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A417310 0013FC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A418740 0007D5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A418F40 000F88 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A419EF0 009837 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A423750 004FE3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A428760 000852 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A428FE0 00094E (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A429960 00008D (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000056031A429A20 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+
+ACPI table initialization:
+Table [DSDT: EDK2    ] (id 01) - 1427 Objects with 129 Devices,  30 Regions,  465 Methods (243/222/92 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 05) -  663 Objects with  12 Devices,  15 Regions,  276 Methods (58/218/31 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 06) -   39 Objects with   1 Devices,   3 Regions,    7 Methods (6/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 07) -   14 Objects with   1 Devices,   1 Regions,    2 Methods (1/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 08) -   14 Objects with   0 Devices,   2 Regions,    2 Methods (1/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 09) -  121 Objects with   0 Devices,   0 Regions,   13 Methods (0/13/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0A) -   26 Objects with   6 Devices,   0 Regions,    1 Methods (0/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0B) -   10 Objects with   0 Devices,   1 Regions,    7 Methods (7/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0C) -   53 Objects with   1 Devices,   1 Regions,   21 Methods (21/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0D) -   15 Objects with   0 Devices,   0 Regions,    9 Methods (0/9/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0E) -   25 Objects with   0 Devices,   0 Regions,   22 Methods (22/0/1 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0F) -   50 Objects with   0 Devices,   0 Regions,   33 Methods (32/1/20 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 10) -  238 Objects with   1 Devices,   1 Regions,  121 Methods (116/5/3 Serial/Non/Cvt)
+ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)
+ACPI Warning: NsLookup: Type mismatch on SCMD (Method), searching for (RegionField) (20260930/nsaccess-730)
+Table [SSDT: EDK2    ] (id 11) -   33 Objects with   1 Devices,   2 Regions,   11 Methods (6/5/6 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 12) -   20 Objects with   1 Devices,   1 Regions,    5 Methods (0/5/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 13) -   17 Objects with   0 Devices,   1 Regions,    8 Methods (0/8/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 14) -    2 Objects with   1 Devices,   0 Regions,    0 Methods (0/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 15) -   12 Objects with   1 Devices,   0 Regions,    3 Methods (1/2/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 16) -   10 Objects with   0 Devices,   0 Regions,    6 Methods (6/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 17) -   17 Objects with   0 Devices,   0 Regions,    1 Methods (0/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 18) -  347 Objects with   2 Devices,   0 Regions,  220 Methods (196/24/20 Serial/Non/Cvt)
+Firmware Error (ACPI): Could not resolve symbol [\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)
+ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)
+ACPI: Skipping parse of AML opcode: Scope (0x0010)
+Table [SSDT: EDK2    ] (id 19) -  170 Objects with   0 Devices,   0 Regions,   97 Methods (83/14/12 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1A) -    2 Objects with   0 Devices,   0 Regions,    2 Methods (2/0/1 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1B) -    2 Objects with   0 Devices,   0 Regions,    1 Methods (1/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1C) -    1 Objects with   0 Devices,   0 Regions,    0 Methods (0/0/0 Serial/Non/Cvt)
+Firmware Error (ACPI): Could not resolve symbol [\_SB.PCI0.GP17.AZAL], AE_NOT_FOUND (20260930/dswload2-176)
+ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260930/psobject-234)
+ACPI: Skipping parse of AML opcode: Scope (0x0010)
+Table [SSDT: EDK2    ] (id 1D) -   13 Objects with   0 Devices,   0 Regions,    6 Methods (4/2/0 Serial/Non/Cvt)
+ACPI: 26 ACPI AML tables successfully acquired and loaded
+
+Final data object initialization: Namespace contains 3349 (0xD15) objects
+                           \SCMD Method       0x56031a42c4a0 011 Args 0 Len 0000 Aml (nil)
+0x56031a5aac00 Length 0x0048   utcache-0315 [Operand Object]       Method  RefCount 0x0001
+0x56031a57b5b0 Length 0x0023  nsxfname-0600 [Not a Descriptor] 
+0x56031a57b470 Length 0x0023  nsxfname-0600 [Not a Descriptor] 
+0x56031a42b830 Length 0x0050   utcache-0315 [State-WalkScope] 
+0x56031a42b7a0 Length 0x0050   utcache-0315 [State-RootParseScope] 
+0x56031a42b1d0 Length 0x0468  dswstate-0582 [Tree Walk State] 
+0x56031a42b150 Length 0x0048   utcache-0315 [Operand Object]       Method  RefCount 0x0001
+ACPI Error: 7 (0x7) Outstanding cache allocations (20260930/uttrack-764)

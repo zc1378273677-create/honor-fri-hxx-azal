@@ -1,0 +1,9 @@
+
+Intel ACPI Component Architecture
+ASL+ Optimizing Compiler/Disassembler version 20260930
+Copyright (c) 2000 - 2026 Intel Corporation
+
+ASL Input:     audio.dsl -  422517 bytes   5477 keywords      0 source lines
+AML Output:    audio.aml -   70358 bytes   3842 opcodes    1635 named objects
+
+Compilation successful. 0 Errors, 51 Warnings, 259 Remarks, 38 Optimizations

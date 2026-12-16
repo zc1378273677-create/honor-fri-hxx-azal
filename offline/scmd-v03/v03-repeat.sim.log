@@ -1,0 +1,187 @@
+Input file /tmp/tmpd9fwdjc0/d.aml, Length 0x1130D (70413) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT1.dat, Length 0x8416 (33814) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT2.dat, Length 0x471 (1137) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT3.dat, Length 0xFD0 (4048) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT4.dat, Length 0xF8 (248) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT5.dat, Length 0x3F6A (16234) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT6.dat, Length 0xCDC (3292) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT7.dat, Length 0x634 (1588) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT8.dat, Length 0x13E4 (5092) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT9.dat, Length 0x6B9 (1721) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT10.dat, Length 0x15C0 (5568) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT11.dat, Length 0x2A87 (10887) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT12.dat, Length 0x96E3 (38627) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT13.dat, Length 0x1D35 (7477) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT14.dat, Length 0x799 (1945) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT15.dat, Length 0x8EF (2287) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT16.dat, Length 0x57 (87) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT17.dat, Length 0x13FC (5116) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT18.dat, Length 0x7D5 (2005) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT19.dat, Length 0xF88 (3976) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT20.dat, Length 0x9837 (38967) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT21.dat, Length 0x4FE3 (20451) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT22.dat, Length 0x852 (2130) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT23.dat, Length 0x94E (2382) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT24.dat, Length 0x8D (141) bytes
+Input file /home/zc/Project/HONOR Linux Suspend Fix/acpi-dump/SSDT25.dat, Length 0xEA5 (3749) bytes
+
+Intel ACPI Component Architecture
+AML Execution/Debug Utility version 20260930
+Copyright (c) 2000 - 2026 Intel Corporation
+
+Automatic loop timeout after 2 seconds
+
+
+ACPI: RSDP 0x000055BE6352AF60 000024 (v02 Intel )
+ACPI: XSDT 0x000055BE7CEB1180 0000FC (v00 Intel  AcpiExec 00001001 INTL 20260930)
+ACPI: FACP 0x000055BE6352B020 000114 (v05 Intel  AcpiExec 00001001 INTL 20260930)
+ACPI: DSDT 0x000055BE7CEB2190 01130D (v02 HONOR  EDK2     00000003 ACPI 00040000)
+ACPI: FACS 0x000055BE6352AF20 000040
+ACPI: SSDT 0x000055BE7CEC34D0 008416 (v02 HONOR  EDK2     00000002 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CECB910 000471 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CECBDB0 000FD0 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CECCDB0 0000F8 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CECCED0 003F6A (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED0E70 000CDC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED1B80 000634 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED21E0 0013E4 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED35F0 0006B9 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED3CE0 0015C0 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED52D0 002A87 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CED7D80 0096E3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE1490 001D35 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE31F0 000799 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE39C0 0008EF (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE42E0 000057 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE4360 0013FC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE5790 0007D5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE5F90 000F88 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEE6F40 009837 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEF07A0 004FE3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEF57B0 000852 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEF6030 00094E (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEF69B0 00008D (v02 HONOR  EDK2     00000001 ACPI 00040000)
+ACPI: SSDT 0x000055BE7CEF6A70 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+
+ACPI table initialization:
+Table [DSDT: EDK2    ] (id 01) - 1430 Objects with 130 Devices,  30 Regions,  466 Methods (243/223/92 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 05) -  663 Objects with  12 Devices,  15 Regions,  276 Methods (58/218/31 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 06) -   39 Objects with   1 Devices,   3 Regions,    7 Methods (6/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 07) -   14 Objects with   1 Devices,   1 Regions,    2 Methods (1/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 08) -   14 Objects with   0 Devices,   2 Regions,    2 Methods (1/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 09) -  121 Objects with   0 Devices,   0 Regions,   13 Methods (0/13/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0A) -   26 Objects with   6 Devices,   0 Regions,    1 Methods (0/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0B) -   10 Objects with   0 Devices,   1 Regions,    7 Methods (7/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0C) -   53 Objects with   1 Devices,   1 Regions,   21 Methods (21/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0D) -   15 Objects with   0 Devices,   0 Regions,    9 Methods (0/9/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0E) -   25 Objects with   0 Devices,   0 Regions,   22 Methods (22/0/1 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 0F) -   50 Objects with   0 Devices,   0 Regions,   33 Methods (32/1/20 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 10) -  238 Objects with   1 Devices,   1 Regions,  121 Methods (116/5/3 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 11) -   33 Objects with   1 Devices,   2 Regions,   10 Methods (6/4/6 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 12) -   20 Objects with   1 Devices,   1 Regions,    5 Methods (0/5/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 13) -   17 Objects with   0 Devices,   1 Regions,    8 Methods (0/8/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 14) -    2 Objects with   1 Devices,   0 Regions,    0 Methods (0/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 15) -   12 Objects with   1 Devices,   0 Regions,    3 Methods (1/2/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 16) -   10 Objects with   0 Devices,   0 Regions,    6 Methods (6/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 17) -   17 Objects with   0 Devices,   0 Regions,    1 Methods (0/1/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 18) -  347 Objects with   2 Devices,   0 Regions,  220 Methods (196/24/20 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 19) -  193 Objects with   0 Devices,   0 Regions,  109 Methods (93/16/14 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1A) -    2 Objects with   0 Devices,   0 Regions,    2 Methods (2/0/1 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1B) -    2 Objects with   0 Devices,   0 Regions,    1 Methods (1/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1C) -    1 Objects with   0 Devices,   0 Regions,    0 Methods (0/0/0 Serial/Non/Cvt)
+Table [SSDT: EDK2    ] (id 1D) -   15 Objects with   0 Devices,   0 Regions,    8 Methods (4/4/0 Serial/Non/Cvt)
+ACPI: 26 ACPI AML tables successfully acquired and loaded
+
+Final data object initialization: Namespace contains 3378 (0xD32) objects
+Evaluating \_SB.PEP._DSM
+  extrace-0225 [00]  ExTracePoint                                    : Method Begin [\ZCMD] execution.
+  extrace-0225 [02]    ExTracePoint                                  : Method Begin [\RCMD] execution.
+  extrace-0160 [03]     ExTraceArgs                                  :  f0
+  extrace-0225 [03]     ExTracePoint                                 : Method End [\RCMD] execution.
+  extrace-0225 [04]      ExTracePoint                                : Method Begin [\WCMD] execution.
+  extrace-0160 [05]       ExTraceArgs                                :  f8, 0
+  extrace-0225 [05]       ExTracePoint                               : Method End [\WCMD] execution.
+  extrace-0225 [06]        ExTracePoint                              : Method Begin [\RCMD] execution.
+  extrace-0160 [07]         ExTraceArgs                              :  f1
+  extrace-0225 [07]         ExTracePoint                             : Method End [\RCMD] execution.
+  extrace-0225 [08]          ExTracePoint                            : Method Begin [\WCMD] execution.
+  extrace-0160 [09]           ExTraceArgs                            :  f9, 0
+  extrace-0225 [09]           ExTracePoint                           : Method End [\WCMD] execution.
+  extrace-0225 [10]            ExTracePoint                          : Method Begin [\RCMD] execution.
+  extrace-0160 [11]             ExTraceArgs                          :  f2
+  extrace-0225 [11]             ExTracePoint                         : Method End [\RCMD] execution.
+  extrace-0225 [12]              ExTracePoint                        : Method Begin [\WCMD] execution.
+  extrace-0160 [13]               ExTraceArgs                        :  fa, 0
+  extrace-0225 [13]               ExTracePoint                       : Method End [\WCMD] execution.
+  extrace-0225 [14]                ExTracePoint                      : Method Begin [\RCMD] execution.
+  extrace-0160 [15]                 ExTraceArgs                      :  f3
+  extrace-0225 [15]                 ExTracePoint                     : Method End [\RCMD] execution.
+  extrace-0225 [16]                  ExTracePoint                    : Method Begin [\WCMD] execution.
+  extrace-0160 [17]                   ExTraceArgs                    :  fb, 0
+  extrace-0225 [17]                   ExTracePoint                   : Method End [\WCMD] execution.
+  extrace-0225 [18]                    ExTracePoint                  : Method Begin [\RCMD] execution.
+  extrace-0160 [19]                     ExTraceArgs                  :  f4
+  extrace-0225 [19]                     ExTracePoint                 : Method End [\RCMD] execution.
+  extrace-0225 [20]                      ExTracePoint                : Method Begin [\WCMD] execution.
+  extrace-0160 [21]                       ExTraceArgs                :  fc, 0
+  extrace-0225 [21]                       ExTracePoint               : Method End [\WCMD] execution.
+  extrace-0225 [22]                        ExTracePoint              : Method Begin [\RCMD] execution.
+  extrace-0160 [23]                         ExTraceArgs              :  f5
+  extrace-0225 [23]                         ExTracePoint             : Method End [\RCMD] execution.
+  extrace-0225 [24]                          ExTracePoint            : Method Begin [\WCMD] execution.
+  extrace-0160 [25]                           ExTraceArgs            :  fd, 0
+  extrace-0225 [25]                           ExTracePoint           : Method End [\WCMD] execution.
+  extrace-0225 [26]                            ExTracePoint          : Method Begin [\RCMD] execution.
+  extrace-0160 [27]                             ExTraceArgs          :  f6
+  extrace-0225 [27]                             ExTracePoint         : Method End [\RCMD] execution.
+  extrace-0225 [28]                              ExTracePoint        : Method Begin [\WCMD] execution.
+  extrace-0160 [29]                               ExTraceArgs        :  fe, 0
+  extrace-0225 [29]                               ExTracePoint       : Method End [\WCMD] execution.
+  extrace-0225 [30]                                ExTracePoint      : Method Begin [\RCMD] execution.
+  extrace-0160 [31]                                 ExTraceArgs      :  f7
+  extrace-0225 [31]                                 ExTracePoint     : Method End [\RCMD] execution.
+  extrace-0225 [32]                                  ExTracePoint    : Method Begin [\WCMD] execution.
+  extrace-0160 [33]                                   ExTraceArgs    :  ff, 0
+  extrace-0225 [33]                                   ExTracePoint   : Method End [\WCMD] execution.
+  extrace-0225 [33]                                   ExTracePoint   : Method End [\ZCMD] execution.
+0xC Outstanding allocations after evaluation of \_SB.PEP._DSM
+Evaluation of \_SB.PEP._DSM returned object 0x55be7ceabe00, external buffer length 18
+  [Integer] = 0000000000000000
+
+Evaluating \_SB.PEP._DSM
+Failed at AML Offset 00007, Opcode 00A2: While (Local0){}
+
+
+Initialized Local Variables for Method [WOBE]:
+    Local0: 0x7fdec0014570 <Obj>             Integer 000000000000AD84
+    Local1: 0x7fdec0014400 <Obj>             Integer 000000000000005D
+    Local2: 0x7fdec0012d30 <Obj>             Integer 0000000000000000
+
+Initialized Arguments for Method [WOBE]:  (1 arguments defined for method invocation)
+    Arg0:   0x7fdec0012f20 <Obj>             Integer 0000000000000001
+
+ACPI Error: Aborting method \_SB.PCI0.LPC0.EC0.WOBE due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)
+ACPI Error: Aborting method \_SB.PCI0.LPC0.EC0.EIOC due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)
+ACPI Error: Aborting method \_SB.PCI0.LPC0.EC0.UPHK due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)
+ACPI Error: Aborting method \_SB.PEP._DSM due to previous error (AE_AML_LOOP_TIMEOUT) (20260930/psparse-567)
+ACPI Error: AE_AML_LOOP_TIMEOUT, while executing \_SB.PEP._DSM from AML Debugger (20260930/dbexec-196)
+0xC Outstanding allocations after evaluation of \_SB.PEP._DSM
+Evaluation of \_SB.PEP._DSM failed with status AE_AML_LOOP_TIMEOUT
+0x7fdec00008d0 Length 0x0006    dbcmds-1325 [Not a Descriptor - too small]
+0x55be7d079220 Length 0x0048   utcache-0315 [Operand Object]       Method  RefCount 0x0001
+0x55be7cf46f90 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46a80 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46960 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46840 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46720 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46570 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf46180 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf18da0 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf186c0 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf18350 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf17900 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cf160f0 Length 0x0050   utcache-0315 [Parse Tree Op] 
+0x55be7cef8360 Length 0x0023  nsxfname-0600 [Not a Descriptor] 
+0x55be7cef8220 Length 0x0023  nsxfname-0600 [Not a Descriptor] 
+0x55be7cef81a0 Length 0x0048   utcache-0315 [Operand Object]       Method  RefCount 0x0001
+ACPI Error: 17 (0x11) Outstanding cache allocations (20260930/uttrack-764)
