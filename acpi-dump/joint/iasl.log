@@ -1,0 +1,413 @@
+File appears to be binary: found 17047 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file dsdt.dat, Length 0x112DB (70363) bytes
+ACPI: DSDT 0x0000000000000000 0112DB (v02 HONOR  EDK2     00000002 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT24.dat, Length 0x8D (141) bytes
+ACPI: SSDT 0x0000000000000000 00008D (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT23.dat, Length 0x94E (2382) bytes
+ACPI: SSDT 0x0000000000000000 00094E (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT22.dat, Length 0x852 (2130) bytes
+ACPI: SSDT 0x0000000000000000 000852 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT21.dat, Length 0x4FE3 (20451) bytes
+ACPI: SSDT 0x0000000000000000 004FE3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT20.dat, Length 0x9837 (38967) bytes
+ACPI: SSDT 0x0000000000000000 009837 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT19.dat, Length 0xF88 (3976) bytes
+ACPI: SSDT 0x0000000000000000 000F88 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT18.dat, Length 0x7D5 (2005) bytes
+ACPI: SSDT 0x0000000000000000 0007D5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT17.dat, Length 0x13FC (5116) bytes
+ACPI: SSDT 0x0000000000000000 0013FC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT16.dat, Length 0x57 (87) bytes
+ACPI: SSDT 0x0000000000000000 000057 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT15.dat, Length 0x8EF (2287) bytes
+ACPI: SSDT 0x0000000000000000 0008EF (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT14.dat, Length 0x799 (1945) bytes
+ACPI: SSDT 0x0000000000000000 000799 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT13.dat, Length 0x1D35 (7477) bytes
+ACPI: SSDT 0x0000000000000000 001D35 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT12.dat, Length 0x96E3 (38627) bytes
+ACPI: SSDT 0x0000000000000000 0096E3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT11.dat, Length 0x2A87 (10887) bytes
+ACPI: SSDT 0x0000000000000000 002A87 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT10.dat, Length 0x15C0 (5568) bytes
+ACPI: SSDT 0x0000000000000000 0015C0 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT9.dat, Length 0x6B9 (1721) bytes
+ACPI: SSDT 0x0000000000000000 0006B9 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT8.dat, Length 0x13E4 (5092) bytes
+ACPI: SSDT 0x0000000000000000 0013E4 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT7.dat, Length 0x634 (1588) bytes
+ACPI: SSDT 0x0000000000000000 000634 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT6.dat, Length 0xCDC (3292) bytes
+ACPI: SSDT 0x0000000000000000 000CDC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT5.dat, Length 0x3F6A (16234) bytes
+ACPI: SSDT 0x0000000000000000 003F6A (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT4.dat, Length 0xF8 (248) bytes
+ACPI: SSDT 0x0000000000000000 0000F8 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT3.dat, Length 0xFD0 (4048) bytes
+ACPI: SSDT 0x0000000000000000 000FD0 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT2.dat, Length 0x471 (1137) bytes
+ACPI: SSDT 0x0000000000000000 000471 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Input file SSDT1.dat, Length 0x8416 (33814) bytes
+ACPI: SSDT 0x0000000000000000 008416 (v02 HONOR  EDK2     00000002 ACPI 00040000)
+Pass 1 parse of [SSDT]
+Pass 2 parse of [SSDT]
+Pass 1 parse of [DSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 10392 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT1.dat, Length 0x8416 (33814) bytes
+ACPI: SSDT 0x0000000000000000 008416 (v02 HONOR  EDK2     00000002 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 425 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT2.dat, Length 0x471 (1137) bytes
+ACPI: SSDT 0x0000000000000000 000471 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1616 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT3.dat, Length 0xFD0 (4048) bytes
+ACPI: SSDT 0x0000000000000000 000FD0 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 74 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT4.dat, Length 0xF8 (248) bytes
+ACPI: SSDT 0x0000000000000000 0000F8 (v01 HONOR  EDK2     00001000 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 12331 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT5.dat, Length 0x3F6A (16234) bytes
+ACPI: SSDT 0x0000000000000000 003F6A (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 758 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT6.dat, Length 0xCDC (3292) bytes
+ACPI: SSDT 0x0000000000000000 000CDC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 519 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT7.dat, Length 0x634 (1588) bytes
+ACPI: SSDT 0x0000000000000000 000634 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1138 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT8.dat, Length 0x13E4 (5092) bytes
+ACPI: SSDT 0x0000000000000000 0013E4 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 525 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT9.dat, Length 0x6B9 (1721) bytes
+ACPI: SSDT 0x0000000000000000 0006B9 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1213 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT10.dat, Length 0x15C0 (5568) bytes
+ACPI: SSDT 0x0000000000000000 0015C0 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1907 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT11.dat, Length 0x2A87 (10887) bytes
+ACPI: SSDT 0x0000000000000000 002A87 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 9792 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT12.dat, Length 0x96E3 (38627) bytes
+ACPI: SSDT 0x0000000000000000 0096E3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 4445 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT13.dat, Length 0x1D35 (7477) bytes
+ACPI: SSDT 0x0000000000000000 001D35 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+
+Intel ACPI Component Architecture
+ASL+ Optimizing Compiler/Disassembler version 20260930
+Copyright (c) 2000 - 2026 Intel Corporation
+
+External object resolution file       SSDT25.dat
+External object resolution file       SSDT24.dat
+External object resolution file       SSDT23.dat
+External object resolution file       SSDT22.dat
+External object resolution file       SSDT21.dat
+External object resolution file       SSDT20.dat
+External object resolution file       SSDT19.dat
+External object resolution file       SSDT18.dat
+External object resolution file       SSDT17.dat
+External object resolution file       SSDT16.dat
+External object resolution file       SSDT15.dat
+External object resolution file       SSDT14.dat
+External object resolution file       SSDT13.dat
+External object resolution file       SSDT12.dat
+External object resolution file       SSDT11.dat
+External object resolution file       SSDT10.dat
+External object resolution file        SSDT9.dat
+External object resolution file        SSDT8.dat
+External object resolution file        SSDT7.dat
+External object resolution file        SSDT6.dat
+External object resolution file        SSDT5.dat
+External object resolution file        SSDT4.dat
+External object resolution file        SSDT3.dat
+External object resolution file        SSDT2.dat
+External object resolution file        SSDT1.dat
+Firmware Error (ACPI): Failure creating named object [SCMD], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 608 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT14.dat, Length 0x799 (1945) bytes
+ACPI: SSDT 0x0000000000000000 000799 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 642 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT15.dat, Length 0x8EF (2287) bytes
+ACPI: SSDT 0x0000000000000000 0008EF (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 27 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT16.dat, Length 0x57 (87) bytes
+ACPI: SSDT 0x0000000000000000 000057 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1492 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT17.dat, Length 0x13FC (5116) bytes
+ACPI: SSDT 0x0000000000000000 0013FC (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 555 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT18.dat, Length 0x7D5 (2005) bytes
+ACPI: SSDT 0x0000000000000000 0007D5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1014 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT19.dat, Length 0xF88 (3976) bytes
+ACPI: SSDT 0x0000000000000000 000F88 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 8146 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT20.dat, Length 0x9837 (38967) bytes
+ACPI: SSDT 0x0000000000000000 009837 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 4536 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT21.dat, Length 0x4FE3 (20451) bytes
+ACPI: SSDT 0x0000000000000000 004FE3 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 694 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT22.dat, Length 0x852 (2130) bytes
+ACPI: SSDT 0x0000000000000000 000852 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 690 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT23.dat, Length 0x94E (2382) bytes
+ACPI: SSDT 0x0000000000000000 00094E (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 75 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT24.dat, Length 0x8D (141) bytes
+ACPI: SSDT 0x0000000000000000 00008D (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+File appears to be binary: found 1023 non-ASCII characters, disassembling
+Binary file appears to be a valid ACPI table, disassembling
+Input file SSDT25.dat, Length 0xEA5 (3749) bytes
+ACPI: SSDT 0x0000000000000000 000EA5 (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Input file SSDT24.dat, Length 0x8D (141) bytes
+ACPI: SSDT 0x0000000000000000 00008D (v02 HONOR  EDK2     00000001 ACPI 00040000)
+Pass 1 parse of [SSDT]
+ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20260930/psobject-234)
+M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT25.dat
+Firmware Error (ACPI): Failure creating named object [M278], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
+External object resolution file       SSDT24.dat
+Firmware Error (ACPI): Failure creating named object [\_SB.PLTF._LPI], AE_ALREADY_EXISTS (20260930/dswload-357)
+Could not parse external ACPI tables, AE_ALREADY_EXISTS
