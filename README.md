@@ -1,5 +1,7 @@
 # HONOR FRI-HXX · AZAL v0.2
 
+#如需获取github工程所有文件，直接去Backup文件夹，下载zip包，防止上传导致的文件丢失
+
 Experimental Fedora ACPI override for one verified FRI-HXX firmware image. Build locally from the stock DSDT. No firmware binaries are distributed.
 
 在 HONOR FRI-HXX BIOS 1.15 上，原厂 SSDT 引用了不存在的 `\_SB.PCI0.GP17.AZAL`。Linux 仍能识别 `1022:15e3`，但原厂环境下这台机器的内置 HD Audio 空闲时停在 D3hot。补充地址后，内核注册了 AZAL.PWRS，控制器绑定了固件节点，播放结束后能回到 D3cold。**只在一台机器验证过；不能保证节电。**
@@ -68,4 +70,3 @@ sudo /usr/bin/python3 -I -B bls.py remove
 
 三次实验启动的 AZAL 解析失败均从原厂每次 2 条降至 0。观察到 D3cold → D0 → D3cold，播放结束约 6.28 秒后重新挂起。两次手动短测及 9 小时 21 分的过夜恢复后人工检查正常。过夜按电荷量与设计电压估算约 0.276 W，原厂另一次过夜约 0.231 W；起始电量及条件不同，不能证明整机节电。首次启动出现一次 ELAN 不完整报告，后两次未复现。SCMD 重名仍存在；两次实机跟踪均执行了八组原始方法调用，本项目不改变 SCMD、WMI 或 EC 策略。
 
-维护与发布流程见 [CONTRIBUTING.md](CONTRIBUTING.md)，版本记录见 [CHANGELOG.md](CHANGELOG.md)。
