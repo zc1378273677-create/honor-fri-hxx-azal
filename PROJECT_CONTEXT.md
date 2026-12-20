@@ -1,5 +1,7 @@
 # HONOR Linux Suspend Fix · 项目交接（审计终版）
 
+> **历史快照，非当前操作指令。** 2026-12-20 整理后请先读[本地工程导航](README.md)。以下进度和命令以 12 月 16 日为界；0.4.1.5、T9 及 0.4.2 后续结果见导航。原路径对照见[迁移清单](archive/MOVED.tsv)，本文相对链接已更新。
+
 业务状态截止：2026-12-16 20:11 左右（Asia/Shanghai，北京时间）。项目根目录：`/home/zc/Project/HONOR Linux Suspend Fix`。本地私用交接，不适合作为公开 README。基于本会话可见记录、用户终端回传和工作区文件；后续如果已重启、更新内核或更改启动项，以新证据为准。
 
 > **新 AI 从这里接手：** 用户在选择 `[HONOR 0.4.1-pre.1 TEST]` 的指引后反馈正常进入；内核状态与之相符，但本身不能辨认所选菜单项，要求消除原生 `virt/tdx` 错误。已生成独立 **0.4.1.5** 增量实验工具，尚无用户执行 `preview`、`install` 或从该入口启动的回传。先看 §6、§10，核对用户是否在迁移期间做过操作。**不要重复安装或直接重启。** 先前 `readme/README.md` 仅为 DSH 升级交接，停在 T5；子目录报告也各自对应当时阶段。历史状态以本文件为入口；执行前以新会话的用户回传、现行代码、当前启动证据为准。
@@ -302,10 +304,10 @@ systemctl --user status honor-t9-probe.service --no-pager
 
 - [readme/README.md](<readme/README.md>)
 - [readme/SHA256SUMS](<readme/SHA256SUMS>)
-- [睡眠诊断记录.md](<睡眠诊断记录.md>)
-- [T2-过夜测试.md](<T2-过夜测试.md>)
-- [T3-中电量测试.md](<T3-中电量测试.md>)
-- [T8-日常合盖记录.md](<T8-日常合盖记录.md>)
+- [睡眠诊断记录.md](<records/睡眠诊断记录.md>)
+- [T2-过夜测试.md](<records/T2-过夜测试.md>)
+- [T3-中电量测试.md](<records/T3-中电量测试.md>)
+- [T8-日常合盖记录.md](<records/T8-日常合盖记录.md>)
 - [sleep_probe.py](<sleep_probe.py>)
 - [daily_probe.py](<daily_probe.py>)
 - [acpi-dump/ACPI静态审计.md](<acpi-dump/ACPI静态审计.md>)
@@ -340,14 +342,14 @@ b058a80ff07c564d17fe3be4df0300f3c86b03a9cb5dee6a8d7eaac5a1439292  honor-v0.4.1.5
 
 | 记录 | JSONL 行数 | resume 条数 |
 |---|---:|---:|
-| [daily-20261216-150449.jsonl](<daily-20261216-150449.jsonl>) | 18 | 4 |
-| [sleep-20261214-205629.jsonl](<sleep-20261214-205629.jsonl>) | 5 | 3 |
-| [sleep-20261214-222828.jsonl](<sleep-20261214-222828.jsonl>) | 8 | 6 |
-| [sleep-20261215-111724.jsonl](<sleep-20261215-111724.jsonl>) | 4 | 2 |
-| [sleep-20261215-140640.jsonl](<sleep-20261215-140640.jsonl>) | 6 | 4 |
-| [sleep-20261215-194202.jsonl](<sleep-20261215-194202.jsonl>) | 5 | 3 |
-| [sleep-20261216-000303.jsonl](<sleep-20261216-000303.jsonl>) | 4 | 2 |
-| [sleep-20261216-001814.jsonl](<sleep-20261216-001814.jsonl>) | 8 | 6 |
-| [sleep-20261216-130125.jsonl](<sleep-20261216-130125.jsonl>) | 5 | 3 |
+| [daily-20261216-150449.jsonl](<records/daily-20261216-150449.jsonl>) | 18 | 4 |
+| [sleep-20261214-205629.jsonl](<records/sleep-20261214-205629.jsonl>) | 5 | 3 |
+| [sleep-20261214-222828.jsonl](<records/sleep-20261214-222828.jsonl>) | 8 | 6 |
+| [sleep-20261215-111724.jsonl](<records/sleep-20261215-111724.jsonl>) | 4 | 2 |
+| [sleep-20261215-140640.jsonl](<records/sleep-20261215-140640.jsonl>) | 6 | 4 |
+| [sleep-20261215-194202.jsonl](<records/sleep-20261215-194202.jsonl>) | 5 | 3 |
+| [sleep-20261216-000303.jsonl](<records/sleep-20261216-000303.jsonl>) | 4 | 2 |
+| [sleep-20261216-001814.jsonl](<records/sleep-20261216-001814.jsonl>) | 8 | 6 |
+| [sleep-20261216-130125.jsonl](<records/sleep-20261216-130125.jsonl>) | 5 | 3 |
 
 本次为文档审计，未运行安装/撤销、未主动调用固件方法、未启动采样或修改系统。复核范围：上表 JSONL 结构、本地引用可达性、所列版本包与脚本摘要、原厂 DSDT/SSDT13、BIOS 提取物及 v0.2/RC1 归档摘要、0.4.1 与 0.4.1.5 目录清单和对应 ZIP 内容。历史运行日志、用户实机体验和外部链接未全部重新验证；表中历史测量不因此升级为独立复现实验。
