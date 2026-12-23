@@ -1,0 +1,815 @@
+charge 2026-12-23T16:52:02+0800 capacity 84 READY: 合盖 45 秒后接电，继续合盖 5 分钟后开盖。记下接电和开盖时刻。
+boot=957.366 delta=0 AC=0 capacity=83
+boot=1043.870 delta=1 AC=1 capacity=83
+boot=1055.892 delta=1 AC=1 capacity=84
+boot=1132.849 delta=2 AC=1 capacity=85
+boot=1211.843 delta=3 AC=1 capacity=86
+boot=1290.848 delta=4 AC=1 capacity=87
+boot=1370.858 delta=5 AC=1 capacity=88
+boot=1449.853 delta=6 AC=1 capacity=89
+boot=1530.848 delta=7 AC=1 capacity=90
+# entries-in-buffer/entries-written: 661/661   #P:12
+charge timeout (checked while awake) restored; suspend delta: 7 trace records: 661
+957.395174 irq_handler_entry: irq=9 name=acpi
+957.395361 acpi_ec_event_handler <-process_one_work
+957.397226 irq_handler_entry: irq=9 name=acpi
+971.438802 wakeup_source_activate: serio0 state=0x11480001
+971.438806 wakeup_source_deactivate: serio0 state=0x11490000
+971.602170 wakeup_source_activate: serio0 state=0x11490001
+971.602175 wakeup_source_deactivate: serio0 state=0x114a0000
+971.951760 irq_handler_entry: irq=7 name=pinctrl_amd
+971.953593 wakeup_source_activate: i2c-ELAN2611:00 state=0x114a0001
+971.953596 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x114b0000
+971.958412 irq_handler_entry: irq=7 name=pinctrl_amd
+971.959041 wakeup_source_activate: i2c-ELAN2611:00 state=0x114b0001
+971.959044 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x114c0000
+971.965727 irq_handler_entry: irq=7 name=pinctrl_amd
+971.966455 wakeup_source_activate: i2c-ELAN2611:00 state=0x114c0001
+971.966459 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x114d0000
+971.972461 irq_handler_entry: irq=7 name=pinctrl_amd
+971.973219 wakeup_source_activate: i2c-ELAN2611:00 state=0x114d0001
+971.973221 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x114e0000
+971.979120 irq_handler_entry: irq=7 name=pinctrl_amd
+971.979779 wakeup_source_activate: i2c-ELAN2611:00 state=0x114e0001
+971.979783 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x114f0000
+971.985946 irq_handler_entry: irq=7 name=pinctrl_amd
+971.986628 wakeup_source_activate: i2c-ELAN2611:00 state=0x114f0001
+971.986631 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11500000
+971.992902 irq_handler_entry: irq=7 name=pinctrl_amd
+971.993610 wakeup_source_activate: i2c-ELAN2611:00 state=0x11500001
+971.993613 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11510000
+971.999827 irq_handler_entry: irq=7 name=pinctrl_amd
+972.000518 wakeup_source_activate: i2c-ELAN2611:00 state=0x11510001
+972.000520 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11520000
+972.006647 irq_handler_entry: irq=7 name=pinctrl_amd
+972.007299 wakeup_source_activate: i2c-ELAN2611:00 state=0x11520001
+972.007302 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11530000
+972.013583 irq_handler_entry: irq=7 name=pinctrl_amd
+972.014309 wakeup_source_activate: i2c-ELAN2611:00 state=0x11530001
+972.014312 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11540000
+972.020685 irq_handler_entry: irq=7 name=pinctrl_amd
+972.021444 wakeup_source_activate: i2c-ELAN2611:00 state=0x11540001
+972.021447 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11550000
+972.027508 irq_handler_entry: irq=7 name=pinctrl_amd
+972.028178 wakeup_source_activate: i2c-ELAN2611:00 state=0x11550001
+972.028181 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11560000
+972.034593 irq_handler_entry: irq=7 name=pinctrl_amd
+972.035338 wakeup_source_activate: i2c-ELAN2611:00 state=0x11560001
+972.035341 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11570000
+972.041237 irq_handler_entry: irq=7 name=pinctrl_amd
+972.041852 wakeup_source_activate: i2c-ELAN2611:00 state=0x11570001
+972.041854 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11580000
+972.048603 irq_handler_entry: irq=7 name=pinctrl_amd
+972.049357 wakeup_source_activate: i2c-ELAN2611:00 state=0x11580001
+972.049361 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11590000
+972.055224 irq_handler_entry: irq=7 name=pinctrl_amd
+972.055939 wakeup_source_activate: i2c-ELAN2611:00 state=0x11590001
+972.055941 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115a0000
+972.062427 irq_handler_entry: irq=7 name=pinctrl_amd
+972.063196 wakeup_source_activate: i2c-ELAN2611:00 state=0x115a0001
+972.063200 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115b0000
+972.069439 irq_handler_entry: irq=7 name=pinctrl_amd
+972.070176 wakeup_source_activate: i2c-ELAN2611:00 state=0x115b0001
+972.070180 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115c0000
+972.075913 irq_handler_entry: irq=7 name=pinctrl_amd
+972.076528 wakeup_source_activate: i2c-ELAN2611:00 state=0x115c0001
+972.076530 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115d0000
+972.083153 irq_handler_entry: irq=7 name=pinctrl_amd
+972.083920 wakeup_source_activate: i2c-ELAN2611:00 state=0x115d0001
+972.083924 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115e0000
+972.089769 irq_handler_entry: irq=7 name=pinctrl_amd
+972.090378 wakeup_source_activate: i2c-ELAN2611:00 state=0x115e0001
+972.090381 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x115f0000
+972.096591 irq_handler_entry: irq=7 name=pinctrl_amd
+972.097346 wakeup_source_activate: i2c-ELAN2611:00 state=0x115f0001
+972.097349 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11600000
+972.103896 irq_handler_entry: irq=7 name=pinctrl_amd
+972.104651 wakeup_source_activate: i2c-ELAN2611:00 state=0x11600001
+972.104655 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11610000
+972.110485 irq_handler_entry: irq=7 name=pinctrl_amd
+972.111878 wakeup_source_activate: i2c-ELAN2611:00 state=0x11610001
+972.111879 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11620000
+972.117241 irq_handler_entry: irq=7 name=pinctrl_amd
+972.117886 wakeup_source_activate: i2c-ELAN2611:00 state=0x11620001
+972.117887 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11630000
+972.124269 irq_handler_entry: irq=7 name=pinctrl_amd
+972.124860 wakeup_source_activate: i2c-ELAN2611:00 state=0x11630001
+972.124862 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11640000
+972.131179 irq_handler_entry: irq=7 name=pinctrl_amd
+972.131846 wakeup_source_activate: i2c-ELAN2611:00 state=0x11640001
+972.131849 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11650000
+972.138078 irq_handler_entry: irq=7 name=pinctrl_amd
+972.138785 wakeup_source_activate: i2c-ELAN2611:00 state=0x11650001
+972.138788 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11660000
+972.145481 irq_handler_entry: irq=7 name=pinctrl_amd
+972.146258 wakeup_source_activate: i2c-ELAN2611:00 state=0x11660001
+972.146262 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11670000
+972.152439 irq_handler_entry: irq=7 name=pinctrl_amd
+972.153206 wakeup_source_activate: i2c-ELAN2611:00 state=0x11670001
+972.153209 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11680000
+972.159203 irq_handler_entry: irq=7 name=pinctrl_amd
+972.159847 wakeup_source_activate: i2c-ELAN2611:00 state=0x11680001
+972.159850 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11690000
+972.166182 irq_handler_entry: irq=7 name=pinctrl_amd
+972.166920 wakeup_source_activate: i2c-ELAN2611:00 state=0x11690001
+972.166923 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116a0000
+972.173047 irq_handler_entry: irq=7 name=pinctrl_amd
+972.173775 wakeup_source_activate: i2c-ELAN2611:00 state=0x116a0001
+972.173779 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116b0000
+972.180057 irq_handler_entry: irq=7 name=pinctrl_amd
+972.180830 wakeup_source_activate: i2c-ELAN2611:00 state=0x116b0001
+972.180833 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116c0000
+972.186589 irq_handler_entry: irq=7 name=pinctrl_amd
+972.187313 wakeup_source_activate: i2c-ELAN2611:00 state=0x116c0001
+972.187317 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116d0000
+972.193799 irq_handler_entry: irq=7 name=pinctrl_amd
+972.194541 wakeup_source_activate: i2c-ELAN2611:00 state=0x116d0001
+972.194544 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116e0000
+972.200551 irq_handler_entry: irq=7 name=pinctrl_amd
+972.201322 wakeup_source_activate: i2c-ELAN2611:00 state=0x116e0001
+972.201326 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x116f0000
+972.207155 irq_handler_entry: irq=7 name=pinctrl_amd
+972.207796 wakeup_source_activate: i2c-ELAN2611:00 state=0x116f0001
+972.207799 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11700000
+972.214379 irq_handler_entry: irq=7 name=pinctrl_amd
+972.215189 wakeup_source_activate: i2c-ELAN2611:00 state=0x11700001
+972.215193 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11710000
+972.221385 irq_handler_entry: irq=7 name=pinctrl_amd
+972.222032 wakeup_source_activate: i2c-ELAN2611:00 state=0x11710001
+972.222036 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11720000
+972.227964 irq_handler_entry: irq=7 name=pinctrl_amd
+972.228623 wakeup_source_activate: i2c-ELAN2611:00 state=0x11720001
+972.228625 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11730000
+972.235217 irq_handler_entry: irq=7 name=pinctrl_amd
+972.235982 wakeup_source_activate: i2c-ELAN2611:00 state=0x11730001
+972.235986 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11740000
+972.241789 irq_handler_entry: irq=7 name=pinctrl_amd
+972.242435 wakeup_source_activate: i2c-ELAN2611:00 state=0x11740001
+972.242437 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11750000
+972.249025 irq_handler_entry: irq=7 name=pinctrl_amd
+972.249823 wakeup_source_activate: i2c-ELAN2611:00 state=0x11750001
+972.249827 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11760000
+972.255612 irq_handler_entry: irq=7 name=pinctrl_amd
+972.256299 wakeup_source_activate: i2c-ELAN2611:00 state=0x11760001
+972.256301 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11770000
+972.262567 irq_handler_entry: irq=7 name=pinctrl_amd
+972.263329 wakeup_source_activate: i2c-ELAN2611:00 state=0x11770001
+972.263333 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11780000
+972.269559 irq_handler_entry: irq=7 name=pinctrl_amd
+972.270317 wakeup_source_activate: i2c-ELAN2611:00 state=0x11780001
+972.270320 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11790000
+972.276314 irq_handler_entry: irq=7 name=pinctrl_amd
+972.276926 wakeup_source_activate: i2c-ELAN2611:00 state=0x11790001
+972.276929 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117a0000
+972.283656 irq_handler_entry: irq=7 name=pinctrl_amd
+972.284417 wakeup_source_activate: i2c-ELAN2611:00 state=0x117a0001
+972.284421 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117b0000
+972.290285 irq_handler_entry: irq=7 name=pinctrl_amd
+972.291012 wakeup_source_activate: i2c-ELAN2611:00 state=0x117b0001
+972.291015 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117c0000
+972.297545 irq_handler_entry: irq=7 name=pinctrl_amd
+972.298310 wakeup_source_activate: i2c-ELAN2611:00 state=0x117c0001
+972.298314 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117d0000
+972.304535 irq_handler_entry: irq=7 name=pinctrl_amd
+972.305269 wakeup_source_activate: i2c-ELAN2611:00 state=0x117d0001
+972.305273 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117e0000
+972.311323 irq_handler_entry: irq=7 name=pinctrl_amd
+972.312048 wakeup_source_activate: i2c-ELAN2611:00 state=0x117e0001
+972.312052 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x117f0000
+972.317932 irq_handler_entry: irq=7 name=pinctrl_amd
+972.318698 wakeup_source_activate: i2c-ELAN2611:00 state=0x117f0001
+972.318699 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11800000
+972.324800 irq_handler_entry: irq=7 name=pinctrl_amd
+972.325421 wakeup_source_activate: i2c-ELAN2611:00 state=0x11800001
+972.325423 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11810000
+972.331705 irq_handler_entry: irq=7 name=pinctrl_amd
+972.332455 wakeup_source_activate: i2c-ELAN2611:00 state=0x11810001
+972.332458 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11820000
+972.338629 irq_handler_entry: irq=7 name=pinctrl_amd
+972.339291 wakeup_source_activate: i2c-ELAN2611:00 state=0x11820001
+972.339293 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11830000
+972.345964 irq_handler_entry: irq=7 name=pinctrl_amd
+972.346733 wakeup_source_activate: i2c-ELAN2611:00 state=0x11830001
+972.346736 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11840000
+972.352543 irq_handler_entry: irq=7 name=pinctrl_amd
+972.353283 wakeup_source_activate: i2c-ELAN2611:00 state=0x11840001
+972.353286 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11850000
+972.359376 irq_handler_entry: irq=7 name=pinctrl_amd
+972.359993 wakeup_source_activate: i2c-ELAN2611:00 state=0x11850001
+972.359994 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11860000
+972.366669 irq_handler_entry: irq=7 name=pinctrl_amd
+972.367422 wakeup_source_activate: i2c-ELAN2611:00 state=0x11860001
+972.367426 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11870000
+972.373356 irq_handler_entry: irq=7 name=pinctrl_amd
+972.374079 wakeup_source_activate: i2c-ELAN2611:00 state=0x11870001
+972.374082 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11880000
+972.380138 irq_handler_entry: irq=7 name=pinctrl_amd
+972.380967 wakeup_source_activate: i2c-ELAN2611:00 state=0x11880001
+972.380969 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11890000
+972.387050 irq_handler_entry: irq=7 name=pinctrl_amd
+972.387712 wakeup_source_activate: i2c-ELAN2611:00 state=0x11890001
+972.387714 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118a0000
+972.393959 irq_handler_entry: irq=7 name=pinctrl_amd
+972.394606 wakeup_source_activate: i2c-ELAN2611:00 state=0x118a0001
+972.394607 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118b0000
+972.401263 irq_handler_entry: irq=7 name=pinctrl_amd
+972.402033 wakeup_source_activate: i2c-ELAN2611:00 state=0x118b0001
+972.402037 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118c0000
+972.407837 irq_handler_entry: irq=7 name=pinctrl_amd
+972.408458 wakeup_source_activate: i2c-ELAN2611:00 state=0x118c0001
+972.408461 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118d0000
+972.415160 irq_handler_entry: irq=7 name=pinctrl_amd
+972.415929 wakeup_source_activate: i2c-ELAN2611:00 state=0x118d0001
+972.415932 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118e0000
+972.421728 irq_handler_entry: irq=7 name=pinctrl_amd
+972.422494 wakeup_source_activate: i2c-ELAN2611:00 state=0x118e0001
+972.422498 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x118f0000
+972.428590 irq_handler_entry: irq=7 name=pinctrl_amd
+972.429280 wakeup_source_activate: i2c-ELAN2611:00 state=0x118f0001
+972.429282 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11900000
+972.435389 irq_handler_entry: irq=7 name=pinctrl_amd
+972.436140 wakeup_source_activate: i2c-ELAN2611:00 state=0x11900001
+972.436141 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11910000
+972.442324 irq_handler_entry: irq=7 name=pinctrl_amd
+972.442948 wakeup_source_activate: i2c-ELAN2611:00 state=0x11910001
+972.442949 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11920000
+972.448743 irq_handler_entry: irq=7 name=pinctrl_amd
+972.449508 wakeup_source_activate: i2c-ELAN2611:00 state=0x11920001
+972.449513 wakeup_source_deactivate: i2c-ELAN2611:00 state=0x11930000
+979.809659 irq_handler_entry: irq=9 name=acpi
+979.809792 acpi_ec_event_handler <-process_one_work
+979.811665 irq_handler_entry: irq=9 name=acpi
+980.880435 suspend_resume: suspend_enter[1] begin
+980.880439 suspend_resume: sync_filesystems[0] begin
+980.908950 suspend_resume: sync_filesystems[0] end
+981.189677 suspend_resume: freeze_processes[0] begin
+981.196213 suspend_resume: freeze_processes[0] end
+981.196215 suspend_resume: suspend_enter[1] end
+981.196351 suspend_resume: dpm_prepare[2] begin
+981.199623 suspend_resume: dpm_prepare[2] end
+981.199628 suspend_resume: dpm_suspend[2] begin
+981.252061 suspend_resume: dpm_suspend[2] end
+981.252076 suspend_resume: dpm_suspend_late[2] begin
+981.449890 suspend_resume: dpm_suspend_late[2] end
+981.450576 suspend_resume: dpm_suspend_noirq[2] begin
+981.533102 suspend_resume: dpm_suspend_noirq[2] end
+981.537445 acpi_s2idle_wake <-s2idle_loop
+981.537731 suspend_resume: machine_suspend[1] begin
+981.538095 suspend_resume: timekeeping_freeze[9] begin
+982.115359 suspend_resume: timekeeping_freeze[9] end
+982.115458 suspend_resume: timekeeping_freeze[0] begin
+1042.115391 suspend_resume: timekeeping_freeze[1] end
+1042.115409 pm_system_irq_wakeup <-irq_can_handle_pm
+1042.115422 pm_system_irq_wakeup <-irq_can_handle_pm
+1042.115531 suspend_resume: machine_suspend[1] end
+1042.115534 acpi_s2idle_wake <-s2idle_loop
+1042.115544 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1042.115566 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1042.115628 acpi_ec_event_handler <-process_one_work
+1042.118716 wakeup_source_activate: ACAD state=0x11930001
+1042.124241 wakeup_source_deactivate: ACAD state=0x11940000
+1042.124284 suspend_resume: dpm_resume_noirq[16] begin
+1042.125247 pm_system_irq_wakeup <-irq_can_handle_pm
+1042.262057 wakeup_source_activate: serio0 state=0x11940001
+1042.262061 wakeup_source_deactivate: serio0 state=0x11950000
+1042.289347 suspend_resume: dpm_resume_noirq[16] end
+1042.289551 suspend_resume: dpm_resume_early[16] begin
+1042.289735 irq_handler_entry: irq=9 name=acpi
+1042.289737 irq_handler_entry: irq=7 name=pinctrl_amd
+1042.289757 irq_handler_entry: irq=30 name=ACPI:Event
+1042.292381 wakeup_source_activate: device:0b state=0x11950001
+1042.292382 wakeup_source_deactivate: device:0b state=0x11960000
+1042.292389 wakeup_source_activate: 0000:00:02.2 state=0x11960001
+1042.321295 irq_handler_entry: irq=9 name=acpi
+1042.321502 acpi_ec_event_handler <-process_one_work
+1042.323509 irq_handler_entry: irq=9 name=acpi
+1042.397172 wakeup_source_deactivate: 0000:00:02.2 state=0x11970000
+1043.398271 irq_handler_entry: irq=7 name=pinctrl_amd
+1043.398311 irq_handler_entry: irq=30 name=ACPI:Event
+1043.399608 wakeup_source_activate: device:0b state=0x11970001
+1043.399611 wakeup_source_deactivate: device:0b state=0x11980000
+1043.399622 wakeup_source_activate: 0000:00:02.2 state=0x11980001
+1043.404477 suspend_resume: dpm_resume_early[16] end
+1043.404480 suspend_resume: dpm_resume[16] begin
+1043.501710 wakeup_source_deactivate: 0000:00:02.2 state=0x11990000
+1043.824857 suspend_resume: dpm_resume[16] end
+1043.824862 suspend_resume: dpm_complete[16] begin
+1043.831941 suspend_resume: dpm_complete[16] end
+1043.831947 suspend_resume: console_resume_all[1] begin
+1043.832032 suspend_resume: console_resume_all[1] end
+1043.832033 suspend_resume: thaw_processes[0] begin
+1043.833365 suspend_resume: thaw_processes[0] end
+1044.254769 irq_handler_entry: irq=9 name=acpi
+1044.254811 acpi_ec_event_handler <-process_one_work
+1044.256207 irq_handler_entry: irq=9 name=acpi
+1056.011404 irq_handler_entry: irq=9 name=acpi
+1056.011542 acpi_ec_event_handler <-process_one_work
+1056.013623 irq_handler_entry: irq=9 name=acpi
+1060.439309 irq_handler_entry: irq=9 name=acpi
+1060.439342 wakeup_source_activate: 0000:c3:00.6 state=0x11990001
+1060.447977 wakeup_source_activate: device:32 state=0x11990002
+1060.447981 wakeup_source_deactivate: device:32 state=0x119a0001
+1060.447998 wakeup_source_activate: device:37 state=0x119a0002
+1060.447999 wakeup_source_deactivate: device:37 state=0x119b0001
+1060.448000 wakeup_source_activate: 0000:c3:00.5 state=0x119b0002
+1060.448002 wakeup_source_activate: device:3c state=0x119b0003
+1060.448002 wakeup_source_deactivate: device:3c state=0x119c0002
+1060.448004 wakeup_source_activate: device:33 state=0x119c0003
+1060.448004 wakeup_source_deactivate: device:33 state=0x119d0002
+1060.448006 wakeup_source_activate: device:38 state=0x119d0003
+1060.448006 wakeup_source_deactivate: device:38 state=0x119e0002
+1060.448007 wakeup_source_activate: 0000:c3:00.3 state=0x119e0003
+1060.448010 wakeup_source_activate: device:3d state=0x119e0004
+1060.448010 wakeup_source_deactivate: device:3d state=0x119f0003
+1060.448011 wakeup_source_activate: 0000:c3:00.4 state=0x119f0004
+1060.448013 wakeup_source_activate: device:12 state=0x119f0005
+1060.448013 wakeup_source_deactivate: device:12 state=0x11a00004
+1060.448014 wakeup_source_activate: 0000:00:03.1 state=0x11a00005
+1060.448016 wakeup_source_activate: device:14 state=0x11a00006
+1060.448017 wakeup_source_deactivate: device:14 state=0x11a10005
+1060.448017 wakeup_source_activate: 0000:00:04.1 state=0x11a10006
+1060.549302 wakeup_source_deactivate: 0000:00:04.1 state=0x11a20005
+1060.549306 wakeup_source_deactivate: 0000:00:03.1 state=0x11a30004
+1060.549307 wakeup_source_deactivate: 0000:c3:00.4 state=0x11a40003
+1060.549309 wakeup_source_deactivate: 0000:c3:00.3 state=0x11a50002
+1060.549310 wakeup_source_deactivate: 0000:c3:00.6 state=0x11a60001
+1060.549312 wakeup_source_deactivate: 0000:c3:00.5 state=0x11a70000
+1071.793900 suspend_resume: suspend_enter[1] begin
+1071.793901 suspend_resume: sync_filesystems[0] begin
+1071.822502 suspend_resume: sync_filesystems[0] end
+1072.057036 suspend_resume: freeze_processes[0] begin
+1072.060366 suspend_resume: freeze_processes[0] end
+1072.060366 suspend_resume: suspend_enter[1] end
+1072.060396 suspend_resume: dpm_prepare[2] begin
+1072.061726 suspend_resume: dpm_prepare[2] end
+1072.061729 suspend_resume: dpm_suspend[2] begin
+1072.100820 suspend_resume: dpm_suspend[2] end
+1072.100835 suspend_resume: dpm_suspend_late[2] begin
+1072.298796 suspend_resume: dpm_suspend_late[2] end
+1072.299396 suspend_resume: dpm_suspend_noirq[2] begin
+1072.365102 suspend_resume: dpm_suspend_noirq[2] end
+1072.368821 acpi_s2idle_wake <-s2idle_loop
+1072.369077 suspend_resume: machine_suspend[1] begin
+1072.369442 suspend_resume: timekeeping_freeze[6] begin
+1131.115389 suspend_resume: timekeeping_freeze[1] end
+1131.115407 pm_system_irq_wakeup <-irq_can_handle_pm
+1131.115426 pm_system_irq_wakeup <-irq_can_handle_pm
+1131.115520 suspend_resume: machine_suspend[1] end
+1131.115523 acpi_s2idle_wake <-s2idle_loop
+1131.115533 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1131.115554 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1131.115625 acpi_ec_event_handler <-process_one_work
+1131.118968 suspend_resume: dpm_resume_noirq[16] begin
+1131.121619 pm_system_irq_wakeup <-irq_can_handle_pm
+1131.255905 wakeup_source_activate: serio0 state=0x11a70001
+1131.255909 wakeup_source_deactivate: serio0 state=0x11a80000
+1131.283137 suspend_resume: dpm_resume_noirq[16] end
+1131.283384 suspend_resume: dpm_resume_early[16] begin
+1131.283471 irq_handler_entry: irq=9 name=acpi
+1131.283473 irq_handler_entry: irq=7 name=pinctrl_amd
+1131.283495 irq_handler_entry: irq=30 name=ACPI:Event
+1131.286196 wakeup_source_activate: device:0b state=0x11a80001
+1131.286196 wakeup_source_deactivate: device:0b state=0x11a90000
+1131.286198 wakeup_source_activate: 0000:00:02.2 state=0x11a90001
+1131.391023 wakeup_source_deactivate: 0000:00:02.2 state=0x11aa0000
+1132.064646 irq_handler_entry: irq=9 name=acpi
+1132.064814 acpi_ec_event_handler <-process_one_work
+1132.074434 irq_handler_entry: irq=9 name=acpi
+1132.392008 irq_handler_entry: irq=7 name=pinctrl_amd
+1132.392048 irq_handler_entry: irq=30 name=ACPI:Event
+1132.393317 wakeup_source_activate: device:0b state=0x11aa0001
+1132.393320 wakeup_source_deactivate: device:0b state=0x11ab0000
+1132.393331 wakeup_source_activate: 0000:00:02.2 state=0x11ab0001
+1132.397840 suspend_resume: dpm_resume_early[16] end
+1132.397844 suspend_resume: dpm_resume[16] begin
+1132.495338 wakeup_source_deactivate: 0000:00:02.2 state=0x11ac0000
+1132.810734 suspend_resume: dpm_resume[16] end
+1132.810746 suspend_resume: dpm_complete[16] begin
+1132.816716 suspend_resume: dpm_complete[16] end
+1132.816721 suspend_resume: console_resume_all[1] begin
+1132.816801 suspend_resume: console_resume_all[1] end
+1132.816802 suspend_resume: thaw_processes[0] begin
+1132.818074 suspend_resume: thaw_processes[0] end
+1161.025273 suspend_resume: suspend_enter[1] begin
+1161.025275 suspend_resume: sync_filesystems[0] begin
+1161.062539 suspend_resume: sync_filesystems[0] end
+1161.296049 suspend_resume: freeze_processes[0] begin
+1161.299218 suspend_resume: freeze_processes[0] end
+1161.299218 suspend_resume: suspend_enter[1] end
+1161.299249 suspend_resume: dpm_prepare[2] begin
+1161.301812 suspend_resume: dpm_prepare[2] end
+1161.301816 suspend_resume: dpm_suspend[2] begin
+1161.343628 suspend_resume: dpm_suspend[2] end
+1161.343634 suspend_resume: dpm_suspend_late[2] begin
+1161.528375 suspend_resume: dpm_suspend_late[2] end
+1161.528949 suspend_resume: dpm_suspend_noirq[2] begin
+1161.595724 suspend_resume: dpm_suspend_noirq[2] end
+1161.599294 acpi_s2idle_wake <-s2idle_loop
+1161.599547 suspend_resume: machine_suspend[1] begin
+1161.599587 suspend_resume: timekeeping_freeze[10] begin
+1210.115390 suspend_resume: timekeeping_freeze[1] end
+1210.115404 pm_system_irq_wakeup <-irq_can_handle_pm
+1210.115406 pm_system_irq_wakeup <-irq_can_handle_pm
+1210.115472 suspend_resume: machine_suspend[1] end
+1210.115474 acpi_s2idle_wake <-s2idle_loop
+1210.115485 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1210.115507 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1210.115578 acpi_ec_event_handler <-process_one_work
+1210.119686 suspend_resume: dpm_resume_noirq[16] begin
+1210.122634 pm_system_irq_wakeup <-irq_can_handle_pm
+1210.251672 wakeup_source_activate: serio0 state=0x11ac0001
+1210.251676 wakeup_source_deactivate: serio0 state=0x11ad0000
+1210.279478 suspend_resume: dpm_resume_noirq[16] end
+1210.279749 suspend_resume: dpm_resume_early[16] begin
+1210.279817 irq_handler_entry: irq=9 name=acpi
+1210.279817 irq_handler_entry: irq=7 name=pinctrl_amd
+1210.279837 irq_handler_entry: irq=30 name=ACPI:Event
+1210.282627 wakeup_source_activate: device:0b state=0x11ad0001
+1210.282627 wakeup_source_deactivate: device:0b state=0x11ae0000
+1210.282629 wakeup_source_activate: 0000:00:02.2 state=0x11ae0001
+1210.386733 wakeup_source_deactivate: 0000:00:02.2 state=0x11af0000
+1211.064920 irq_handler_entry: irq=9 name=acpi
+1211.065092 acpi_ec_event_handler <-process_one_work
+1211.067240 irq_handler_entry: irq=9 name=acpi
+1211.386748 irq_handler_entry: irq=7 name=pinctrl_amd
+1211.386787 irq_handler_entry: irq=30 name=ACPI:Event
+1211.387689 wakeup_source_activate: device:0b state=0x11af0001
+1211.387691 wakeup_source_deactivate: device:0b state=0x11b00000
+1211.387701 wakeup_source_activate: 0000:00:02.2 state=0x11b00001
+1211.393116 suspend_resume: dpm_resume_early[16] end
+1211.393120 suspend_resume: dpm_resume[16] begin
+1211.491051 wakeup_source_deactivate: 0000:00:02.2 state=0x11b10000
+1211.805764 suspend_resume: dpm_resume[16] end
+1211.805770 suspend_resume: dpm_complete[16] begin
+1211.810925 suspend_resume: dpm_complete[16] end
+1211.810930 suspend_resume: console_resume_all[1] begin
+1211.811013 suspend_resume: console_resume_all[1] end
+1211.811014 suspend_resume: thaw_processes[0] begin
+1211.812218 suspend_resume: thaw_processes[0] end
+1240.049411 suspend_resume: suspend_enter[1] begin
+1240.049413 suspend_resume: sync_filesystems[0] begin
+1240.077619 suspend_resume: sync_filesystems[0] end
+1240.310525 suspend_resume: freeze_processes[0] begin
+1240.313924 suspend_resume: freeze_processes[0] end
+1240.313925 suspend_resume: suspend_enter[1] end
+1240.313955 suspend_resume: dpm_prepare[2] begin
+1240.315889 suspend_resume: dpm_prepare[2] end
+1240.315891 suspend_resume: dpm_suspend[2] begin
+1240.354852 suspend_resume: dpm_suspend[2] end
+1240.354863 suspend_resume: dpm_suspend_late[2] begin
+1240.552276 suspend_resume: dpm_suspend_late[2] end
+1240.552789 suspend_resume: dpm_suspend_noirq[2] begin
+1240.620124 suspend_resume: dpm_suspend_noirq[2] end
+1240.624249 acpi_s2idle_wake <-s2idle_loop
+1240.624504 suspend_resume: machine_suspend[1] begin
+1240.624870 suspend_resume: timekeeping_freeze[10] begin
+1289.115392 suspend_resume: timekeeping_freeze[5] end
+1289.115405 pm_system_irq_wakeup <-irq_can_handle_pm
+1289.115406 pm_system_irq_wakeup <-irq_can_handle_pm
+1289.115516 suspend_resume: machine_suspend[1] end
+1289.115519 acpi_s2idle_wake <-s2idle_loop
+1289.115529 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1289.115550 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1289.115613 acpi_ec_event_handler <-process_one_work
+1289.119668 suspend_resume: dpm_resume_noirq[16] begin
+1289.122318 pm_system_irq_wakeup <-irq_can_handle_pm
+1289.254036 wakeup_source_activate: serio0 state=0x11b10001
+1289.254040 wakeup_source_deactivate: serio0 state=0x11b20000
+1289.282047 suspend_resume: dpm_resume_noirq[16] end
+1289.282082 irq_handler_entry: irq=7 name=pinctrl_amd
+1289.282104 irq_handler_entry: irq=30 name=ACPI:Event
+1289.282307 suspend_resume: dpm_resume_early[16] begin
+1289.282399 irq_handler_entry: irq=9 name=acpi
+1289.284162 wakeup_source_activate: device:0b state=0x11b20001
+1289.284163 wakeup_source_deactivate: device:0b state=0x11b30000
+1289.284165 wakeup_source_activate: 0000:00:02.2 state=0x11b30001
+1289.389157 wakeup_source_deactivate: 0000:00:02.2 state=0x11b40000
+1289.552321 irq_handler_entry: irq=9 name=acpi
+1289.552491 acpi_ec_event_handler <-process_one_work
+1289.562633 irq_handler_entry: irq=9 name=acpi
+1290.390346 irq_handler_entry: irq=7 name=pinctrl_amd
+1290.390386 irq_handler_entry: irq=30 name=ACPI:Event
+1290.391342 wakeup_source_activate: device:0b state=0x11b40001
+1290.391344 wakeup_source_deactivate: device:0b state=0x11b50000
+1290.391349 wakeup_source_activate: 0000:00:02.2 state=0x11b50001
+1290.396667 suspend_resume: dpm_resume_early[16] end
+1290.396671 suspend_resume: dpm_resume[16] begin
+1290.493160 wakeup_source_deactivate: 0000:00:02.2 state=0x11b60000
+1290.811285 suspend_resume: dpm_resume[16] end
+1290.811291 suspend_resume: dpm_complete[16] begin
+1290.816306 suspend_resume: dpm_complete[16] end
+1290.816310 suspend_resume: console_resume_all[1] begin
+1290.816368 suspend_resume: console_resume_all[1] end
+1290.816369 suspend_resume: thaw_processes[0] begin
+1290.817599 suspend_resume: thaw_processes[0] end
+1319.049331 suspend_resume: suspend_enter[1] begin
+1319.049332 suspend_resume: sync_filesystems[0] begin
+1319.073338 suspend_resume: sync_filesystems[0] end
+1319.319409 suspend_resume: freeze_processes[0] begin
+1319.323375 suspend_resume: freeze_processes[0] end
+1319.323376 suspend_resume: suspend_enter[1] end
+1319.323411 suspend_resume: dpm_prepare[2] begin
+1319.325424 suspend_resume: dpm_prepare[2] end
+1319.325427 suspend_resume: dpm_suspend[2] begin
+1319.367609 suspend_resume: dpm_suspend[2] end
+1319.367621 suspend_resume: dpm_suspend_late[2] begin
+1319.551535 suspend_resume: dpm_suspend_late[2] end
+1319.551885 suspend_resume: dpm_suspend_noirq[2] begin
+1319.618065 suspend_resume: dpm_suspend_noirq[2] end
+1319.621881 acpi_s2idle_wake <-s2idle_loop
+1319.622137 suspend_resume: machine_suspend[1] begin
+1319.622488 suspend_resume: timekeeping_freeze[9] begin
+1369.115390 suspend_resume: timekeeping_freeze[1] end
+1369.115403 pm_system_irq_wakeup <-irq_can_handle_pm
+1369.115405 pm_system_irq_wakeup <-irq_can_handle_pm
+1369.115516 suspend_resume: machine_suspend[1] end
+1369.115519 acpi_s2idle_wake <-s2idle_loop
+1369.115530 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1369.115551 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1369.115620 acpi_ec_event_handler <-process_one_work
+1369.119003 suspend_resume: dpm_resume_noirq[16] begin
+1369.121637 pm_system_irq_wakeup <-irq_can_handle_pm
+1369.258858 wakeup_source_activate: serio0 state=0x11b60001
+1369.258862 wakeup_source_deactivate: serio0 state=0x11b70000
+1369.287671 suspend_resume: dpm_resume_noirq[16] end
+1369.287736 irq_handler_entry: irq=9 name=acpi
+1369.287736 irq_handler_entry: irq=7 name=pinctrl_amd
+1369.287758 irq_handler_entry: irq=30 name=ACPI:Event
+1369.287874 suspend_resume: dpm_resume_early[16] begin
+1369.290195 wakeup_source_activate: device:0b state=0x11b70001
+1369.290196 wakeup_source_deactivate: device:0b state=0x11b80000
+1369.290205 wakeup_source_activate: 0000:00:02.2 state=0x11b80001
+1369.393962 wakeup_source_deactivate: 0000:00:02.2 state=0x11b90000
+1369.552177 irq_handler_entry: irq=9 name=acpi
+1369.552344 acpi_ec_event_handler <-process_one_work
+1369.554559 irq_handler_entry: irq=9 name=acpi
+1370.396125 irq_handler_entry: irq=7 name=pinctrl_amd
+1370.396165 irq_handler_entry: irq=30 name=ACPI:Event
+1370.397223 wakeup_source_activate: device:0b state=0x11b90001
+1370.397225 wakeup_source_deactivate: device:0b state=0x11ba0000
+1370.397235 wakeup_source_activate: 0000:00:02.2 state=0x11ba0001
+1370.401622 suspend_resume: dpm_resume_early[16] end
+1370.401625 suspend_resume: dpm_resume[16] begin
+1370.498200 wakeup_source_deactivate: 0000:00:02.2 state=0x11bb0000
+1370.820177 suspend_resume: dpm_resume[16] end
+1370.820189 suspend_resume: dpm_complete[16] begin
+1370.825429 suspend_resume: dpm_complete[16] end
+1370.825435 suspend_resume: console_resume_all[1] begin
+1370.825518 suspend_resume: console_resume_all[1] end
+1370.825519 suspend_resume: thaw_processes[0] begin
+1370.826779 suspend_resume: thaw_processes[0] end
+1399.040697 suspend_resume: suspend_enter[1] begin
+1399.040699 suspend_resume: sync_filesystems[0] begin
+1399.061659 suspend_resume: sync_filesystems[0] end
+1399.295389 suspend_resume: freeze_processes[0] begin
+1399.299156 suspend_resume: freeze_processes[0] end
+1399.299156 suspend_resume: suspend_enter[1] end
+1399.299188 suspend_resume: dpm_prepare[2] begin
+1399.301114 suspend_resume: dpm_prepare[2] end
+1399.301117 suspend_resume: dpm_suspend[2] begin
+1399.341757 suspend_resume: dpm_suspend[2] end
+1399.341769 suspend_resume: dpm_suspend_late[2] begin
+1399.539443 suspend_resume: dpm_suspend_late[2] end
+1399.540027 suspend_resume: dpm_suspend_noirq[2] begin
+1399.604033 suspend_resume: dpm_suspend_noirq[2] end
+1399.608706 acpi_s2idle_wake <-s2idle_loop
+1399.608970 suspend_resume: machine_suspend[1] begin
+1399.609346 suspend_resume: timekeeping_freeze[8] begin
+1448.115390 suspend_resume: timekeeping_freeze[5] end
+1448.115404 pm_system_irq_wakeup <-irq_can_handle_pm
+1448.115405 pm_system_irq_wakeup <-irq_can_handle_pm
+1448.115507 suspend_resume: machine_suspend[1] end
+1448.115509 acpi_s2idle_wake <-s2idle_loop
+1448.115522 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1448.115542 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1448.115605 acpi_ec_event_handler <-process_one_work
+1448.118977 suspend_resume: dpm_resume_noirq[16] begin
+1448.121639 pm_system_irq_wakeup <-irq_can_handle_pm
+1448.252791 wakeup_source_activate: serio0 state=0x11bb0001
+1448.252795 wakeup_source_deactivate: serio0 state=0x11bc0000
+1448.281649 suspend_resume: dpm_resume_noirq[16] end
+1448.281687 irq_handler_entry: irq=7 name=pinctrl_amd
+1448.281704 pm_system_irq_wakeup <-irq_can_handle_pm
+1448.281724 irq_handler_entry: irq=9 name=acpi
+1448.281918 irq_handler_entry: irq=30 name=ACPI:Event
+1448.282016 suspend_resume: dpm_resume_early[16] begin
+1448.283836 wakeup_source_activate: device:0b state=0x11bc0001
+1448.283837 wakeup_source_deactivate: device:0b state=0x11bd0000
+1448.283840 wakeup_source_activate: 0000:00:02.2 state=0x11bd0001
+1448.387910 wakeup_source_deactivate: 0000:00:02.2 state=0x11be0000
+1449.061215 irq_handler_entry: irq=9 name=acpi
+1449.061384 acpi_ec_event_handler <-process_one_work
+1449.063573 irq_handler_entry: irq=9 name=acpi
+1449.388950 irq_handler_entry: irq=7 name=pinctrl_amd
+1449.388989 irq_handler_entry: irq=30 name=ACPI:Event
+1449.390002 wakeup_source_activate: device:0b state=0x11be0001
+1449.390004 wakeup_source_deactivate: device:0b state=0x11bf0000
+1449.390009 wakeup_source_activate: 0000:00:02.2 state=0x11bf0001
+1449.395311 suspend_resume: dpm_resume_early[16] end
+1449.395314 suspend_resume: dpm_resume[16] begin
+1449.492222 wakeup_source_deactivate: 0000:00:02.2 state=0x11c00000
+1449.810620 suspend_resume: dpm_resume[16] end
+1449.810629 suspend_resume: dpm_complete[16] begin
+1449.817163 suspend_resume: dpm_complete[16] end
+1449.817168 suspend_resume: console_resume_all[1] begin
+1449.817227 suspend_resume: console_resume_all[1] end
+1449.817229 suspend_resume: thaw_processes[0] begin
+1449.818536 suspend_resume: thaw_processes[0] end
+1478.048809 suspend_resume: suspend_enter[1] begin
+1478.048810 suspend_resume: sync_filesystems[0] begin
+1478.070024 suspend_resume: sync_filesystems[0] end
+1478.304699 suspend_resume: freeze_processes[0] begin
+1478.308101 suspend_resume: freeze_processes[0] end
+1478.308102 suspend_resume: suspend_enter[1] end
+1478.308132 suspend_resume: dpm_prepare[2] begin
+1478.310056 suspend_resume: dpm_prepare[2] end
+1478.310059 suspend_resume: dpm_suspend[2] begin
+1478.348728 suspend_resume: dpm_suspend[2] end
+1478.348740 suspend_resume: dpm_suspend_late[2] begin
+1478.533535 suspend_resume: dpm_suspend_late[2] end
+1478.533877 suspend_resume: dpm_suspend_noirq[2] begin
+1478.599848 suspend_resume: dpm_suspend_noirq[2] end
+1478.603815 acpi_s2idle_wake <-s2idle_loop
+1478.604079 suspend_resume: machine_suspend[1] begin
+1478.604451 suspend_resume: timekeeping_freeze[8] begin
+1529.115392 suspend_resume: timekeeping_freeze[5] end
+1529.115405 pm_system_irq_wakeup <-irq_can_handle_pm
+1529.115406 pm_system_irq_wakeup <-irq_can_handle_pm
+1529.115497 suspend_resume: machine_suspend[1] end
+1529.115499 acpi_s2idle_wake <-s2idle_loop
+1529.115510 acpi_ec_dispatch_gpe <-acpi_s2idle_wake.part.0
+1529.115529 pm_system_cancel_wakeup <-acpi_ec_dispatch_gpe
+1529.115645 acpi_ec_event_handler <-process_one_work
+1529.120104 suspend_resume: dpm_resume_noirq[16] begin
+1529.123132 pm_system_irq_wakeup <-irq_can_handle_pm
+1529.251666 wakeup_source_activate: serio0 state=0x11c00001
+1529.251671 wakeup_source_deactivate: serio0 state=0x11c10000
+1529.280098 suspend_resume: dpm_resume_noirq[16] end
+1529.280161 irq_handler_entry: irq=7 name=pinctrl_amd
+1529.280163 irq_handler_entry: irq=9 name=acpi
+1529.280182 irq_handler_entry: irq=30 name=ACPI:Event
+1529.280298 suspend_resume: dpm_resume_early[16] begin
+1529.282994 wakeup_source_activate: device:0b state=0x11c10001
+1529.282996 wakeup_source_deactivate: device:0b state=0x11c20000
+1529.282998 wakeup_source_activate: 0000:00:02.2 state=0x11c20001
+1529.386751 wakeup_source_deactivate: 0000:00:02.2 state=0x11c30000
+1530.051721 irq_handler_entry: irq=9 name=acpi
+1530.051941 acpi_ec_event_handler <-process_one_work
+1530.054207 irq_handler_entry: irq=9 name=acpi
+1530.387574 irq_handler_entry: irq=7 name=pinctrl_amd
+1530.387609 irq_handler_entry: irq=30 name=ACPI:Event
+1530.388706 wakeup_source_activate: device:0b state=0x11c30001
+1530.388708 wakeup_source_deactivate: device:0b state=0x11c40000
+1530.388718 wakeup_source_activate: 0000:00:02.2 state=0x11c40001
+1530.394026 suspend_resume: dpm_resume_early[16] end
+1530.394029 suspend_resume: dpm_resume[16] begin
+1530.491075 wakeup_source_deactivate: 0000:00:02.2 state=0x11c50000
+1530.809200 suspend_resume: dpm_resume[16] end
+1530.809206 suspend_resume: dpm_complete[16] begin
+1530.815756 suspend_resume: dpm_complete[16] end
+1530.815761 suspend_resume: console_resume_all[1] begin
+1530.815808 suspend_resume: console_resume_all[1] end
+1530.815809 suspend_resume: thaw_processes[0] begin
+1530.817084 suspend_resume: thaw_processes[0] end
+[  893.792047] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  893.792266] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  893.792284] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  916.206086] honor-x14 kernel: ACPI: EC: Query(0x19) scheduled
+[  916.206380] honor-x14 kernel: ACPI: EC: Query(0x19) started
+[  916.206420] honor-x14 kernel: ACPI: EC: Query(0x19) stopped
+[  917.275025] honor-x14 kernel: PM: suspend entry (s2idle)
+[  919.650687] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[  919.650736] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[  919.650765] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[  919.650796] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[  919.650820] honor-x14 kernel: ACPI: EC: Query(0x32) scheduled
+[  919.650851] honor-x14 kernel: ACPI: EC: Query(0x32) started
+[  919.650881] honor-x14 kernel: ACPI: EC: Query(0x32) stopped
+[  919.650940] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[  919.650966] honor-x14 kernel: PM: resume from suspend-to-idle
+[  919.651080] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[  919.651199] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[  919.651223] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  919.651258] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  919.651288] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  919.652375] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[  919.658341] honor-x14 kernel: PM: resume devices took 0.427 seconds
+[  919.677676] honor-x14 kernel: PM: suspend exit
+[  920.074013] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  920.074079] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  920.074105] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  931.831144] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  931.831450] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  931.831529] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  947.611100] honor-x14 kernel: PM: suspend entry (s2idle)
+[  949.890357] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[  949.890385] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[  949.890399] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[  949.890414] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[  949.890432] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  949.890465] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  949.890482] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  949.890527] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[  949.890549] honor-x14 kernel: PM: resume from suspend-to-idle
+[  949.890632] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[  949.890716] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[  949.891495] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  949.891514] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  949.891532] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  949.891545] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[  949.895907] honor-x14 kernel: PM: resume devices took 0.419 seconds
+[  949.912568] honor-x14 kernel: PM: suspend exit
+[  978.097016] honor-x14 kernel: PM: suspend entry (s2idle)
+[  980.369057] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[  980.369079] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[  980.369098] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[  980.369118] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[  980.369141] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  980.369169] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  980.369188] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  980.369235] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[  980.369258] honor-x14 kernel: PM: resume from suspend-to-idle
+[  980.369330] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[  980.369418] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[  980.370225] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[  980.370259] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[  980.370287] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[  980.370315] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[  980.375044] honor-x14 kernel: PM: resume devices took 0.418 seconds
+[  980.390093] honor-x14 kernel: PM: suspend exit
+[ 1008.605339] honor-x14 kernel: PM: suspend entry (s2idle)
+[ 1010.884143] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[ 1010.884173] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[ 1010.884198] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[ 1010.884223] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[ 1010.884248] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1010.884285] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1010.884311] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1010.884366] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[ 1010.884389] honor-x14 kernel: PM: resume from suspend-to-idle
+[ 1010.884496] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[ 1010.884584] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[ 1010.885290] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1010.885321] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1010.885345] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1010.885623] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[ 1010.890651] honor-x14 kernel: PM: resume devices took 0.420 seconds
+[ 1010.905106] honor-x14 kernel: PM: suspend exit
+[ 1039.115014] honor-x14 kernel: PM: suspend entry (s2idle)
+[ 1041.400115] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[ 1041.400151] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[ 1041.400178] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[ 1041.400208] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[ 1041.400227] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1041.400253] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1041.400271] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1041.400318] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[ 1041.400341] honor-x14 kernel: PM: resume from suspend-to-idle
+[ 1041.400450] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[ 1041.400530] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[ 1041.401179] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1041.401199] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1041.401221] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1041.401443] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[ 1041.406280] honor-x14 kernel: PM: resume devices took 0.424 seconds
+[ 1041.421439] honor-x14 kernel: PM: suspend exit
+[ 1069.614304] honor-x14 kernel: PM: suspend entry (s2idle)
+[ 1071.885668] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[ 1071.885691] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[ 1071.885710] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[ 1071.885733] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[ 1071.885750] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1071.885780] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1071.885801] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1071.885841] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[ 1071.885865] honor-x14 kernel: PM: resume from suspend-to-idle
+[ 1071.885948] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[ 1071.886035] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[ 1071.886053] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[ 1071.886805] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1071.886828] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1071.886846] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1071.886863] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[ 1071.891231] honor-x14 kernel: PM: resume devices took 0.422 seconds
+[ 1071.911018] honor-x14 kernel: PM: suspend exit
+[ 1100.115012] honor-x14 kernel: PM: suspend entry (s2idle)
+[ 1102.373841] honor-x14 kernel: PM: Triggering wakeup from IRQ 7
+[ 1102.373875] honor-x14 kernel: PM: Triggering wakeup from IRQ 9
+[ 1102.373900] honor-x14 kernel: ACPI: EC: ACPI EC GPE status set
+[ 1102.373921] honor-x14 kernel: ACPI: EC: ACPI EC GPE dispatched
+[ 1102.373952] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1102.373987] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1102.374013] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1102.374098] honor-x14 kernel: ACPI: PM: Wakeup after ACPI Notify sync
+[ 1102.374120] honor-x14 kernel: PM: resume from suspend-to-idle
+[ 1102.374216] honor-x14 kernel: PM: Triggering wakeup from IRQ 0
+[ 1102.374296] honor-x14 kernel: GPIO 18 is active: 0x10147a00
+[ 1102.375126] honor-x14 kernel: ACPI: EC: Query(0x33) scheduled
+[ 1102.375147] honor-x14 kernel: ACPI: EC: Query(0x33) started
+[ 1102.375165] honor-x14 kernel: ACPI: EC: Query(0x33) stopped
+[ 1102.375181] honor-x14 kernel: GPIO 18 is active: 0x10157a00
+[ 1102.379921] honor-x14 kernel: PM: resume devices took 0.422 seconds
+[ 1102.394090] honor-x14 kernel: PM: suspend exit
+[ 1130.627012] honor-x14 kernel: PM: suspend entry (s2idle)
+[ 1132.892404] honor-x14 kernel: PM: resume devices took 0.415 seconds
+[ 1132.908374] honor-x14 kernel: PM: suspend exit

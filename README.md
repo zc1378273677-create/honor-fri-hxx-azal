@@ -1,13 +1,27 @@
 # HONOR Linux Suspend Fix · FRI-HXX
 
-针对 HONOR FRI-HXX 笔记本的非官方 Linux 挂起与唤醒实验。项目研究合盖后频繁恢复、音频控制器空闲电源状态和 ACPI 报错，并提供一个可从 GRUB 手动选择的测试启动项。
+针对 HONOR FRI-HXX 笔记本的非官方 Linux 挂起与唤醒实验，研究合盖后频繁恢复、音频控制器空闲电源状态和 ACPI 报错。
+
+**[下载 v0.4.4 · Fedora 45 / 7.3.10](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.4)** · [使用限制与回退](github-v0.4.4/RELEASE.md) · [实验索引](records/README.md) · [交接](HANDOFF.md)
+
+> **v0.4.4 是单机实验插件，安装会改变默认启动项。** 仅在一台 FRI-HXX 上完成接电短测，不能据此推断过夜表现。下方 v0.4.2 的操作步骤不适用于 v0.4.4。
+
+| 用途 | 入口 | 状态 |
+|---|---|---|
+| 本机日常使用 | [v0.4.4 持久化插件](maintenance/persist044.py) | 7.3.10 TDX GPIO18 已设为默认，[首启和 5 分 52 秒接电短测通过](records/044-20261224.md)。保留原厂和 v0.4.3 回退项。 |
+| 独立分发包 | [v0.4.2 使用指南](github-v0.4.2/source/README.md) | 仅 7.3.9，手动选择，不自动继承。不是当前本机安装步骤。 |
+| 充电合盖研究 | [C5-B](records/C5-B-20261223.md) · [C6](records/C6-20261223.md) | v0.4.4 过滤 GPIO 18 唤醒，保留 EC 唤醒。触发机制仍待验证。 |
+
+日常只读核实：`python3 -I -B maintenance/status.py`。新会话不用加载旧聊天、长篇交接或原始日志。
+
+## v0.4.2 分发包（以下至实测表前仅适用于 7.3.9）
 
 **[v0.4.2 正式版 · Fedora 45 / 7.3.9](github-v0.4.2/RELEASE.md)** · [中文使用指南](github-v0.4.2/source/README.md) · [English guide](github-v0.4.2/source/README.en.md) · [验证记录](github-v0.4.2/source/VALIDATION.md)
 
 > [!WARNING]
 > **7.3.9 的 TDX 测试项已完成短测与合盖充电测试，卸载仍待验证。** 新版尚无电池过夜功耗结论，充电时频繁恢复的原因也未确定。
 
-## 这台电脑能用吗？
+### 这台电脑能用吗？
 
 以下条件必须同时满足。同一商品名或 BIOS 版本不保证 ACPI 表相同。
 
@@ -21,7 +35,7 @@
 
 **不要为了运行工具而降低安全设置。** 测试项使用 `iommu=pt`，可能减弱 DMA 隔离。ACPI 覆盖也可能影响音频和电源管理。任何条件不符或预览出现 `STOP`，请停止操作。
 
-## 新版做了什么？
+### v0.4.2 做了什么？
 
 [工具源码](github-v0.4.2/source/honor.py) 从本机原厂 DSDT 生成 ACPI 覆盖表，补充 `GP17.AZAL` 音频设备节点和 `SCMD` 方法转发。工具新增独立的 BLS 启动项，不刷写 BIOS，不替换原 initramfs，不更改默认启动项，也不依赖旧版。
 
@@ -30,7 +44,7 @@
 
 本版同一时间只能安装一种模式。7.3.8 的旧项可以保留。不要叠加旧版覆盖表、复用旧归档或直接使用其他机器导出的固件。
 
-## 下载与检查
+### 下载与检查
 
 1. 将 [v0.4.2 源码包](github-v0.4.2/honor-fri-hxx-v0.4.2-source.zip)和[配套校验文件](github-v0.4.2/honor-fri-hxx-v0.4.2-source.zip.sha256)放在同一空目录。
 2. 在下载目录以普通用户运行以下命令。需要 Python 3.10+ 和 `unzip`。这些步骤只校验、解压和运行模拟测试，不安装启动项。
@@ -66,7 +80,7 @@ python3 -B -m unittest -v
 | 7.3.9 正式版 | [v0.4.2 发布说明](github-v0.4.2/RELEASE.md) · [源码、测试和文档](github-v0.4.2/source/) |
 | 7.3.8 预发行版 | [v0.4.2-pre.1 下载](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.2-pre.1) · [发布说明](github-pre-v0.4.2-pre.1/RELEASE.md) · [源码、测试和文档](github-pre-v0.4.2-pre.1/source/) |
 | 开发时的工作快照 | [v0.4.2-pre.1 工作目录](honor-fri-hxx-v0.4.2-pre.1/) 保留安装前的说明；使用时以发布文档为准。 |
-| 采样与报告 | [全部记录](records/) · [放电探针](sleep_probe.py) · [日常及充电探针](daily_probe.py)。探针写入运行时工作目录。 |
+| 采样与报告 | [实验索引](records/README.md) · [放电探针](sleep_probe.py) · [日常及充电探针](daily_probe.py)。探针写入运行时工作目录。 |
 | ACPI 研究 | [静态审计](acpi-dump/ACPI静态审计.md) · [离线实验](offline/README.md) · [SCMD 分析](offline/scmd-v03/README.md) |
 | 旧版工具 | [AZAL v0.2](honor-fri-hxx-azal/) · [v0.4.1-pre.1](honor-fri-hxx-v0.4.1-pre.1/) · [v0.4.1.5](honor-v0.4.1.5/) |
 | 历史资料 | [早期记录](readme/README.md) · [阶段性研究笔记](PROJECT_CONTEXT.md) · [旧版与快照](archive/) · [路径迁移对照](archive/MOVED.tsv) |

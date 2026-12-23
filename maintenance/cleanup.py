@@ -23,6 +23,8 @@ CPIO = 'f4d47add1e692b863be76b0ed85d9f3dfcfca48f6ceffa4a5a3ba137038a3478'
 TDX = 'initcall_blacklist=tdx_enable'
 K8 = '7.3.8-300.fc45.x86_64'
 K9 = '7.3.9-300.fc45.x86_64'
+K10 = '7.3.10-300.fc45.x86_64'
+GPIO18 = 'gpiolib_acpi.ignore_wake=AMDI0030:00@18'
 
 
 @dataclass(frozen=True)
@@ -33,6 +35,7 @@ class Profile:
     image: str
     digest: str = CPIO
     modes: tuple = (False, True)
+    extra: tuple = ()
 
     def entry(self, mid):
         return BLS / f'{self.prefix}{mid}-{self.kernel}.conf'
@@ -48,6 +51,8 @@ PROFILES = {
                     'c3ed08aa53c55ccb16fd2f705e9b1d2dc964df6330825096eadb4ea71867dcbb', (False,)),
     '0.4.2-pre.1': Profile(K8, 'honor-042pre1-', 'HONOR 0.4.2-pre.1', f'honor-042pre1-{K8}.cpio'),
     '0.4.2': Profile(K9, 'honor-042-', 'HONOR 0.4.2', f'honor-042-{K9}.cpio'),
+    '0.4.3-pre.1': Profile(K10, 'honor-043pre1-', 'HONOR 0.4.3-pre.1 GPIO18',
+                           f'honor-043pre1-{K10}.cpio', modes=(True,), extra=(GPIO18,)),
 }
 
 
@@ -98,10 +103,21 @@ def profile_matches(p, source, found):
         opts = 'iommu=pt ' + opts
     for tdx in p.modes:
         expected = dict(source, title=f"{source['title']} [{p.title}{' TDX' if tdx else ''} TEST]",
-                        initrd=f"/{p.image} {source['initrd']}", options=(TDX + ' ' if tdx else '') + opts)
+                        initrd=f"/{p.image} {source['initrd']}",
+                        options=' '.join((*((TDX,) if tdx else ()), *p.extra, opts)))
         if found == expected:
             return True
     return False
+
+
+def managed(versions):
+    # Persistent entries are inspected here, but retired only by their own plugin.
+    profiles = dict(PROFILES)
+    for k in versions:
+        if tuple(map(int, KERNEL.fullmatch(k).groups())) >= (7, 3, 10, 300):
+            profiles['0.4.3:' + k] = Profile(k, 'honor-043-', 'HONOR 0.4.3',
+                                           f'honor-043-{k}.cpio', modes=(True,))
+    return profiles
 
 
 def validate(files, mid, versions):
@@ -123,7 +139,7 @@ def validate(files, mid, versions):
                           r'( iommu=pt)?( \$tuned_params)?', s.get('options', '')), '原厂项异常: ' + k)
         stock[k] = s
     active = {}
-    for key, p in PROFILES.items():
+    for key, p in managed(versions).items():
         entry, image = p.entry(mid), BOOT / p.image
         if entry not in files:
             continue
@@ -155,11 +171,15 @@ def bls_files():
 def snapshot(mid, versions, current):
     need(kernel_versions() == versions and current in versions, '内核列表变更')
     files = {p: checked(p).read_bytes() for p in bls_files()}
-    for p in {BOOT / spec.image for spec in PROFILES.values()}:
+    for p in {BOOT / spec.image for spec in managed(versions).values()}:
         if os.path.lexists(p):
             files[p] = checked(p).read_bytes()
     validate(files, mid, versions)
-    check_menu(files, original(mid, current).stem)
+    default = original(mid, current).stem
+    managed_default = 'honor-043-' + default
+    if BLS / (managed_default + '.conf') in files and 'saved_entry=' + managed_default in run('/usr/bin/grub2-editenv', '-', 'list'):
+        default = managed_default
+    check_menu(files, default)
     for k in [*versions, '0-rescue-' + mid]:
         checked(BOOT / ('vmlinuz-' + k))
         checked(BOOT / ('initramfs-' + k + '.img'))
@@ -168,7 +188,8 @@ def snapshot(mid, versions, current):
 
 def inventory(files, mid, versions, current):
     active = validate(files, mid, versions)
-    print(f'已核对 {len(bls_files())} 个启动项。默认：{current} 原厂；Rescue 在；无一次性启动。')
+    name = 'HONOR 0.4.3' if 'saved_entry=honor-043-' + original(mid, current).stem in run('/usr/bin/grub2-editenv', '-', 'list') else '原厂'
+    print(f'已核对 {len(bls_files())} 个启动项。默认：{current} {name}；Rescue 在；无一次性启动。')
     for k in versions:
         labels = []
         for key, p in active.items():
@@ -305,6 +326,7 @@ def maintain(args, versions, current, mid):
     inventory(before, mid, versions, current)
     if not (args.profiles or args.restore or args.kernel):
         return
+    check_menu(before, original(mid, current).stem)
     require_stock()
 
     def verify(wanted, kernels=versions):

@@ -111,6 +111,45 @@ class Boot(unittest.TestCase):
         self.assertNotIn(MID, self.logs.getvalue())
         self.assertNotIn('b'*36, self.logs.getvalue())
 
+    def test_gpio18_isolated_install_and_reversal(self):
+        import gpio18 as g
+        self.kernels.insert(0, NEXT)
+        self.env = ['saved_entry=' + MID + '-' + NEXT]
+        self.add_kernel(NEXT)
+        before = c.snapshot(MID, self.kernels, NEXT)
+        p = c.PROFILES[g.VERSION]
+        items = g.plan(before, MID, self.kernels, self.blobs[p.image])
+        self.assertEqual(c.snapshot(MID, self.kernels, NEXT), before)
+        self.assertEqual(c.fields(items[p.entry(MID)])['options'].split()[:2], [c.TDX, c.GPIO18])
+        def fail():
+            raise ValueError('postcheck')
+        with self.assertRaisesRegex(ValueError, 'postcheck'):
+            g.publish(items, fail)
+        self.assertEqual(c.snapshot(MID, self.kernels, NEXT), before)
+        g.publish(items, lambda: self.assertEqual(c.snapshot(MID, self.kernels, NEXT), before | items))
+        with self.assertRaises(ValueError):
+            g.plan(before | items, MID, self.kernels, self.blobs[p.image])
+        self.maintain([g.VERSION], apply=True)
+        self.assertEqual(c.snapshot(MID, self.kernels, NEXT), before)
+        self.maintain(restore=self.backup().name, apply=True)
+        self.assertEqual(c.snapshot(MID, self.kernels, NEXT), before | items)
+
+    def test_gpio18_refuses_missing_fallback_or_existing_policy(self):
+        import gpio18 as g
+        self.kernels.insert(0, NEXT)
+        self.env = ['saved_entry=' + MID + '-' + NEXT]
+        self.add_kernel(NEXT)
+        before = c.snapshot(MID, self.kernels, NEXT)
+        stock_path = c.original(MID, NEXT)
+        blob = self.blobs[c.PROFILES[g.VERSION].image]
+        for policy in ('acpi.ec_no_wakeup=1', c.GPIO18, 'gpiolib_acpi.ignore_interrupt=AMDI0030:00@18'):
+            bad = before | {stock_path: before[stock_path].replace(b'quiet', b'quiet ' + policy.encode())}
+            with self.assertRaises(ValueError):
+                g.plan(bad, MID, self.kernels, blob)
+        _, missing = c.profile_plan(before, MID, self.kernels, ['0.4.2'])
+        with self.assertRaises(ValueError):
+            g.plan(missing, MID, self.kernels, blob)
+
     def test_previous_backup_with_dnf_plan(self):
         for key in LEGACY:
             self.add_profile(key)
