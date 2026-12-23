@@ -2,20 +2,20 @@
 
 针对 HONOR FRI-HXX 笔记本的非官方 Linux 挂起与唤醒实验。项目研究合盖后频繁恢复、音频控制器空闲电源状态和 ACPI 报错，并提供一个可从 GRUB 手动选择的测试启动项。
 
-**[下载 v0.4.2-pre.1 预发行版](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.2-pre.1)** · [中文使用指南](github-pre-v0.4.2-pre.1/source/README.md) · [English guide](github-pre-v0.4.2-pre.1/source/README.en.md) · [验证记录](github-pre-v0.4.2-pre.1/source/VALIDATION.md)
+**[v0.4.2 正式版 · Fedora 45 / 7.3.9](github-v0.4.2/RELEASE.md)** · [中文使用指南](github-v0.4.2/source/README.md) · [English guide](github-v0.4.2/source/README.en.md) · [验证记录](github-v0.4.2/source/VALIDATION.md)
 
 > [!WARNING]
-> 仅在一台匹配设备上完成了 TDX 模式的短时挂起与恢复。**新版尚无过夜功耗结论，充电时频繁恢复的原因也未确定。** 如果只是想了解测试结果，请直接阅读下方记录，无需修改启动配置。
+> **7.3.9 的 TDX 测试项已完成短测与合盖充电测试，卸载仍待验证。** 新版尚无电池过夜功耗结论，充电时频繁恢复的原因也未确定。
 
 ## 这台电脑能用吗？
 
 以下条件必须同时满足。同一商品名或 BIOS 版本不保证 ACPI 表相同。
 
-| 检查项 | v0.4.2-pre.1 要求 |
+| 检查项 | v0.4.2 要求 |
 | --- | --- |
 | 机型与主板 | HONOR `FRI-HXX` / `FRI-HXX-PCB`，AMD 平台，BIOS 1.15 |
-| 操作系统 | Fedora 45，内核 `7.3.8-300.fc45.x86_64` |
-| 固件表 | 原厂 DSDT 和 SSDT13 均须匹配[已验证的 SHA-256](github-pre-v0.4.2-pre.1/source/VALIDATION.md) |
+| 操作系统 | Fedora 45，内核 `7.3.9-300.fc45.x86_64` |
+| 固件表 | 原厂 DSDT 和 SSDT13 均须匹配[已验证的 SHA-256](github-v0.4.2/source/VALIDATION.md) |
 | 引导方式 | UEFI、传统 GRUB BLS、独立 `/boot`、非 UKI；同内核原厂项仍为默认项 |
 | 安全与恢复 | 环境已允许 ACPI 表覆盖，Secure Boot 已关闭、lockdown 为 `none`，且已验证原厂入口和外部救援介质 |
 
@@ -23,34 +23,38 @@
 
 ## 新版做了什么？
 
-[工具源码](github-pre-v0.4.2-pre.1/source/honor.py) 从本机原厂 DSDT 生成 ACPI 覆盖表，补充 `GP17.AZAL` 音频设备节点和 `SCMD` 方法转发。工具新增独立的 BLS 启动项，不刷写 BIOS，不替换原 initramfs，不更改默认启动项，也不依赖旧版。
+[工具源码](github-v0.4.2/source/honor.py) 从本机原厂 DSDT 生成 ACPI 覆盖表，补充 `GP17.AZAL` 音频设备节点和 `SCMD` 方法转发。工具新增独立的 BLS 启动项，不刷写 BIOS，不替换原 initramfs，不更改默认启动项，也不依赖旧版。
 
 - **基础模式**：在测试项中保留或补充一个 `iommu=pt`。
 - **TDX 模式**：在基础模式上增加 `initcall_blacklist=tdx_enable`，跳过 Intel TDX 主机初始化，而非过滤日志。该选项仅针对本项目的 AMD 测试平台。
 
-同一时间只能安装一种模式。不要叠加旧版覆盖表，也不要直接使用仓库中其他机器导出的固件或启动归档。
+本版同一时间只能安装一种模式。7.3.8 的旧项可以保留。不要叠加旧版覆盖表、复用旧归档或直接使用其他机器导出的固件。
 
 ## 下载与检查
 
-1. 下载[带版本号的源码包](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/download/v0.4.2-pre.1/honor-fri-hxx-v0.4.2-pre.1-source.zip)和[配套校验文件](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/download/v0.4.2-pre.1/honor-fri-hxx-v0.4.2-pre.1-source.zip.sha256)，放在同一目录。不要用 GitHub 自动生成的 **Source code (zip)** 代替该附件。
+1. 将 [v0.4.2 源码包](github-v0.4.2/honor-fri-hxx-v0.4.2-source.zip)和[配套校验文件](github-v0.4.2/honor-fri-hxx-v0.4.2-source.zip.sha256)放在同一空目录。
 2. 在下载目录以普通用户运行以下命令。需要 Python 3.10+ 和 `unzip`。这些步骤只校验、解压和运行模拟测试，不安装启动项。
 
 ```bash
-sha256sum -c honor-fri-hxx-v0.4.2-pre.1-source.zip.sha256 &&
-unzip honor-fri-hxx-v0.4.2-pre.1-source.zip &&
-cd honor-fri-hxx-v0.4.2-pre.1 &&
+sha256sum -c honor-fri-hxx-v0.4.2-source.zip.sha256 &&
+unzip honor-fri-hxx-v0.4.2-source.zip &&
+cd honor-fri-hxx-v0.4.2 &&
 sha256sum -c SHA256SUMS &&
 python3 -B -m unittest -v
 ```
 
-3. 校验通过后，阅读[使用指南与回退步骤](github-pre-v0.4.2-pre.1/source/README.md)。从同内核原厂入口启动，先做只读预览。校验和只能验证文件一致性，模拟测试不能替代硬件检查。
+3. 校验通过后，阅读[使用指南与回退步骤](github-v0.4.2/source/README.md)。从同内核原厂入口启动，先做只读预览。校验和只能验证文件一致性，模拟测试不能替代硬件检查。
 
 **出现异常时**，从 GRUB 手动选择不带 `TEST` 的原厂项。升级内核或 BIOS 前，先按指南在原厂环境中撤销本版；不要通配删除启动文件。
+
+**本机日常维护**：在项目根目录执行 `python3 -I -B maintenance/cleanup.py` 快看运行和已装内核。完整只读盘点、精简实验项、恢复备份及卸载指定旧内核见[内核清理速查](maintenance/README.md)。维护工具独立于发布包。
 
 ## 实测结果与未解决问题
 
 | 记录 | 观察结果 | 如何解读 |
 | --- | --- | --- |
+| [v0.4.2 · 7.3.9 基线和离线验证](github-v0.4.2/source/VALIDATION.md) · [实机启动记录](records/Fedora更新交接-20261221.md) | TDX 项启动后 DSDT Rev 4 生效，内核明确跳过 `tdx_enable`。与前一次同内核原厂启动相比，ACPI 错误日志从 5 条降至 0 条。 | 静音流停止后声卡短时仍为 D0，后续合盖前已为 D3cold。 |
+| [C2 · 7.3.9 TDX 充电合盖](records/C2-充电合盖-20261221.md) | 95 次成功挂起、0 次失败。45%–99% 仍有 55 次恢复，首次读到 100% 后明显减少。 | 接电记录不能推算电池过夜功耗。 |
 | [v0.4.2-pre.1 · TDX 短测](github-pre-v0.4.2-pre.1/source/VALIDATION.md) | 一次约 6 秒的 s2idle 成功恢复，设备恢复耗时 450 ms | 不是亮屏耗时。基础模式、缺少 `iommu=pt` 时自动补充及卸载仅做过模拟测试。 |
 | [v0.4.1.5 · T9 电池过夜](records/T9-过夜测试.md) | 合盖 11 小时 9 分 18 秒，中途恢复 5 次，硬件驻留率 99.958% | 约 0.240 W 是旧版稳定子段的估算值，不是整夜平均值，也不是新版数据。 |
 | [C1 · 充电合盖](records/C1-充电合盖-20261217.md) | 充电期间 55 次恢复与电量变化发生在同一秒，回睡间隔中位数约 28 秒 | 未独立确认启动入口；时间相关性不足以证明是电量变化或 EC 触发了恢复。 |
@@ -59,7 +63,8 @@ python3 -B -m unittest -v
 
 | 要查找的内容 | 位置 |
 | --- | --- |
-| 当前预发行版 | [发布说明](github-pre-v0.4.2-pre.1/RELEASE.md) · [发布源码、测试和文档](github-pre-v0.4.2-pre.1/source/) |
+| 7.3.9 正式版 | [v0.4.2 发布说明](github-v0.4.2/RELEASE.md) · [源码、测试和文档](github-v0.4.2/source/) |
+| 7.3.8 预发行版 | [v0.4.2-pre.1 下载](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.2-pre.1) · [发布说明](github-pre-v0.4.2-pre.1/RELEASE.md) · [源码、测试和文档](github-pre-v0.4.2-pre.1/source/) |
 | 开发时的工作快照 | [v0.4.2-pre.1 工作目录](honor-fri-hxx-v0.4.2-pre.1/) 保留安装前的说明；使用时以发布文档为准。 |
 | 采样与报告 | [全部记录](records/) · [放电探针](sleep_probe.py) · [日常及充电探针](daily_probe.py)。探针写入运行时工作目录。 |
 | ACPI 研究 | [静态审计](acpi-dump/ACPI静态审计.md) · [离线实验](offline/README.md) · [SCMD 分析](offline/scmd-v03/README.md) |
