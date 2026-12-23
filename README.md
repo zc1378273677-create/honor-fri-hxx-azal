@@ -1,6 +1,27 @@
-# HONOR Linux Suspend Fix · FRI-HXX
+# 荣耀 X14 锐龙版 2024（FRI-H56）Linux 睡眠与唤醒修复
 
-针对 HONOR FRI-HXX 笔记本的非官方 Linux 挂起与唤醒实验，研究合盖后频繁恢复、音频控制器空闲电源状态和 ACPI 报错。
+**HONOR Linux Suspend Fix** 是针对荣耀 X14 锐龙版 2024 的非官方实验项目，重点排查 Fedora 下充电合盖后频繁自动唤醒、待机耗电和 ACPI 报错，记录 Linux 挂起（s2idle）与恢复的实测结果。
+
+## 如何确认是同一款电脑？
+
+| 识别方式 | 本项目的测试机 |
+| --- | --- |
+| 官方商品名 | 荣耀笔记本 X14 锐龙版 2024 R5 集显 16GB+512GB (FRI-H56) |
+| 购买时常用名称 | 荣耀X14 锐龙版 2024 |
+| 处理器 | AMD Ryzen 5 7640HS |
+| Linux 读取的 DMI 信息 | 产品 `FRI-HXX` · 主板 `FRI-HXX-PCB` · BIOS `1.15` |
+
+`FRI-H56` 是商品型号，`FRI-HXX` 是这台测试机在 Linux 中显示的产品标识。可用以下只读命令依次查看产品、主板和 BIOS 版本，无需 `sudo`：
+
+```sh
+cat /sys/class/dmi/id/product_name /sys/class/dmi/id/board_name /sys/class/dmi/id/bios_version
+```
+
+**同名或同系列不代表兼容。** 使用前还需核对对应版本要求的内核、ACPI 表和引导方式。
+
+**关于指纹识别：** 这款荣耀 X14 的指纹识别器可以在 Fedora 下驱动，但按我在 Linux 下的实际体验，操作繁琐，日常使用并不方便，因此不建议专门为它安装驱动。本项目不提供指纹驱动，后续也没有集成计划。
+
+## 版本与测试记录
 
 **[下载 v0.4.4 · Fedora 45 / 7.3.10](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.4)** · [使用限制与回退](github-v0.4.4/RELEASE.md) · [实验索引](records/README.md) · [交接](HANDOFF.md)
 
