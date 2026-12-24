@@ -2,6 +2,8 @@
 
 **HONOR Linux Suspend Fix** 是针对荣耀 X14 锐龙版 2024 的非官方实验项目，重点排查 Fedora 下充电合盖后频繁自动唤醒、待机耗电和 ACPI 报错，记录 Linux 挂起（s2idle）与恢复的实测结果。
 
+**使用与更新：** 我目前在这台荣耀 X14 上日常使用 v0.4.4 补丁，暂未发现明显问题。我会跟进 Linux 内核更新，适配补丁通常会随新内核一同发布，有时会晚几天。
+
 ## 如何确认是同一款电脑？
 
 | 识别方式 | 本项目的测试机 |
@@ -25,7 +27,7 @@ cat /sys/class/dmi/id/product_name /sys/class/dmi/id/board_name /sys/class/dmi/i
 
 **[下载 v0.4.4 · Fedora 45 / 7.3.10](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.4)** · [使用限制与回退](github-v0.4.4/RELEASE.md) · [实验索引](records/README.md) · [交接](HANDOFF.md)
 
-> **v0.4.4 是单机实验插件，安装会改变默认启动项。** 仅在一台 FRI-HXX 上完成接电短测，不能据此推断过夜表现。下方 v0.4.2 的操作步骤不适用于 v0.4.4。
+> **v0.4.4 是单机实验插件，安装会改变默认启动项。** 目前仅在一台 FRI-HXX 上完成接电短测和过夜测试。下方 v0.4.2 的操作步骤不适用于 v0.4.4。
 
 | 用途 | 入口 | 状态 |
 |---|---|---|
