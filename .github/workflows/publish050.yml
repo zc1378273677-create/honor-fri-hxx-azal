@@ -1,0 +1,38 @@
+name: Publish verified v0.5.0 assets
+on:
+  push:
+    tags: ['v0.5.0']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: github-v0.5.0
+      - working-directory: github-v0.5.0
+        run: |
+          set -eu
+          echo 'e179ae462f0991ae3b1d85b953ebe8ab1e1d37a6aacd3badd7ff484652505142  honor-fri-hxx-v0.5.0-source.zip' | sha256sum -c -
+          sha256sum -c honor-fri-hxx-v0.5.0-source.zip.sha256
+          unzip -q honor-fri-hxx-v0.5.0-source.zip
+          cd honor-fri-hxx-v0.5.0
+          sha256sum -c SHA256SUMS
+          python3 -B -m unittest discover -s maintenance
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: github-v0.5.0
+      - working-directory: github-v0.5.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.5.0 --verify-tag --title 'HONOR FRI-HXX v0.5.0 · 原生 ACPI 风扇转速监测' --notes-file RELEASE.md honor-fri-hxx-v0.5.0-source.zip honor-fri-hxx-v0.5.0-source.zip.sha256

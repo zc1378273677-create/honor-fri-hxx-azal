@@ -25,6 +25,8 @@ cat /sys/class/dmi/id/product_name /sys/class/dmi/id/board_name /sys/class/dmi/i
 
 ## 版本与测试记录
 
+**[v0.5.0 · 原生 ACPI 风扇转速监测](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.5.0)** · [升级限制与回退](github-v0.5.0/RELEASE.md)。仅支持已验证的 FAN01 环境从 0.4.4 迁移；只读 RPM，不调速。实机 FAN01 恢复后读数正常，新版独立启动项已部署，首启待验证。
+
 **[下载 v0.4.4 · Fedora 45 / 7.3.10](https://github.com/zc1378273677-create/honor-fri-hxx-azal/releases/tag/v0.4.4)** · [使用限制与回退](github-v0.4.4/RELEASE.md) · [实验索引](records/README.md) · [交接](HANDOFF.md)
 
 > **v0.4.4 是单机实验插件，安装会改变默认启动项。** 目前仅在一台 FRI-HXX 上完成接电短测和过夜测试。下方 v0.4.2 的操作步骤不适用于 v0.4.4。

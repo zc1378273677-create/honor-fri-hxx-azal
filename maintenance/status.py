@@ -29,14 +29,17 @@ def main():
     hook = Path('/etc/kernel/install.d/99-honor-fri.install')
     try:
         data = hook.read_bytes()
-        version = next((v for v, name in [('044', 'persist044.py'), ('043', 'persist.py')]
-                        if data == Path(__file__).with_name(name).read_bytes()), None)
+        version = next((v for v, name in [('050', 'persist050.py'), ('044', 'persist044.py'), ('043', 'persist.py')]
+                        if Path(__file__).with_name(name).is_file() and data == Path(__file__).with_name(name).read_bytes()), None)
         state = '.'.join(version) + ' 与工作区一致' if version else '与工作区不同'
         if not os.access(hook, os.X_OK):
             state += '，不可执行'
     except OSError:
         state = '缺失或不可读'
-    print('插件:', state, '；本内核可见归档:', [v for v in ('043', '044') if Path('/boot/honor-' + v + '-' + k + '.cpio').is_file()])
+    print('插件:', state, '；本内核可见归档:', [v for v in ('043', '044', 'fan01', '050') if Path('/boot/honor-' + v + '-' + k + '.cpio').is_file()])
+    for dev in Path('/sys/bus/acpi/devices').glob('PNP0C0B:*'):
+        if read(dev / 'path') == r'\_SB_.HFN0':
+            print('HFN0 风扇 RPM:', [read(h / 'fan1_input') for h in Path('/sys/class/hwmon').glob('hwmon*') if read(h / 'name') == 'acpi_fan'])
     words = read('/proc/cmdline').split()
     if words != ['?']:
         print('参数次数: iommu=pt', words.count('iommu=pt'), 'TDX 跳过', words.count('initcall_blacklist=tdx_enable'))
