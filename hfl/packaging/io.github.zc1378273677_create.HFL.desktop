@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Application
+Name=HFL Sleep Repair
+Name[zh_CN]=HFL 睡眠修复
+GenericName=HONOR Linux diagnostics
+GenericName[zh_CN]=荣耀笔记本 Linux 诊断
+Comment=Check sleep and resume, manage boot repairs and GRUB menu visibility
+Comment[zh_CN]=查看睡眠和唤醒情况，管理修补与 GRUB 菜单
+Exec=/usr/bin/hfl gui
+TryExec=hfl
+Icon=io.github.zc1378273677_create.HFL
+Terminal=false
+Actions=Compare;
+StartupNotify=true
+Categories=System;Monitor;
+Keywords=HONOR;Fedora;Linux;Suspend;GRUB;ACPI;IOMMU;
+Keywords[zh_CN]=荣耀;睡眠;挂起;唤醒;内核;修补;Fedora;GRUB;ACPI;
+
+[Desktop Action Compare]
+Name=Compare with 0.5.0
+Name[zh_CN]=与 0.5.0 对比
+Exec=/usr/bin/hfl gui --compare

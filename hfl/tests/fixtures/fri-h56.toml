@@ -1,0 +1,86 @@
+# TEST ONLY：完全模拟的原厂新装场景，不是当前机器的探测结果。
+schema = 1
+simulation = true
+
+[machine]
+sys_vendor = "HONOR"
+product_name = "FRI-HXX"
+board_name = "FRI-HXX-PCB"
+product_sku = "C233"
+cpu_vendor = "AuthenticAMD"
+cpu_model = "AMD Ryzen 5 7640HS"
+
+[firmware]
+bios_version = "1.15"
+ec_firmware_release = "1.15"
+ec_device = "PNP0C09:00"
+ec_path = '\_SB_.PCI0.LPC0.EC0_'
+gpio_driver = "amd_gpio"
+gpio_wake_pin = "AMDI0030:00@18"
+gpio_bridge_path = '\_SB_.PCI0.GPP6'
+gpio_device_path = '\_SB_.PCI0.GPP6.WLAN'
+honor_ec_loaded = false
+ec_no_wakeup = false
+gpio_acpi_event = true
+ignore_wake = ""
+ignore_interrupt = ""
+
+[platform]
+os_id = "fedora"
+version_id = "45"
+arch = "x86_64"
+uefi = true
+grub_bls = true
+separate_boot = true
+uki = false
+secure_boot = false
+lockdown = "none"
+
+[kernel]
+release = "7.3.10-300.fc45.x86_64"
+config_y = [
+    "X86_64", "ACPI", "ACPI_EC", "SUSPEND", "BLK_DEV_INITRD", "ACPI_TABLE_UPGRADE",
+    "GPIO_ACPI", "GPIOLIB", "PINCTRL_AMD", "ACPI_FAN", "HWMON", "AMD_IOMMU",
+    "INTEL_TDX_HOST", "KALLSYMS",
+]
+tdx_enable_symbols = ["t"]
+image_matches = true
+modules_match = true
+initramfs_matches = true
+archive_chain_clean = true
+parameter_semantics_verified = true
+relevant_args = ["iommu=pt"]
+
+[acpi]
+source = "stock"
+dsdt_oem_revision = 2
+headers_valid = true
+fan_override_present = false
+
+[acpi.tables]
+DSDT = "TEST:17be7ce9acadd784cf3aeaa95ff93c034d15f16c8081c30468231ec40f09b51d"
+SSDT1 = "TEST:7a73f9057b4c5feb1e5b0dde2720de9e8a8df926e813034e79680f5136f22fbf"
+SSDT2 = "TEST:1d521dafa27266c0c4305dabae96eb4900c8266a58e5fead082cd48d57168685"
+SSDT3 = "TEST:2718dc412c1964d32fe81f53201d555f8569e83cc7c167c430f28a6c03fbd15b"
+SSDT4 = "TEST:5eea1dbca311ed9818049c857be46861698afe298eefc9cdb84cd32fc1aa0b81"
+SSDT5 = "TEST:1dd54dc326b2bc1f49391eebb5479f62b35f6ede26f260021f74c0138418e099"
+SSDT6 = "TEST:165570860701230ee8df099fd51e72b7fdcb93e19cce434f4f21f95ae9822e26"
+SSDT7 = "TEST:1569e000be62718f7bada120ddf9ee64c9b230b9bd212191923f9dc8280344ee"
+SSDT8 = "TEST:2d339d554417f0a7a4e375797d91fb59cdfd4ddefaffdbdefac2d5d3b3d9fe32"
+SSDT9 = "TEST:fbf0bc55beccdbfebdd9d41495c514981cba2e236c1953cf46f4cba82ce924f2"
+SSDT10 = "TEST:57acac796337279258b6f9a80530998f61aaac17d38a5900cd105732309b0b90"
+SSDT11 = "TEST:6f8f4bd3e4ab06c91ee6838799bb6fb3fc6cb4c5513a6785c9339145d8d4ac03"
+SSDT12 = "TEST:15ac17a69d7bb34117a7bc7d650ae79aba0367ee0d1cb2e12f18f69c47e1e358"
+SSDT13 = "TEST:3f20be0ed645bbcd4a8e2ab20ffc6df32d9ed84736b68039e72ecb340678acdd"
+SSDT14 = "TEST:ddc9289c9618446ead5a13341fbb6fe2668ffd7bb05cd5817d99692e532d1d46"
+SSDT15 = "TEST:7fad79a36c9b8a754effe5618ee560b54afd4810182331a926d652b0f3f5a3fc"
+SSDT16 = "TEST:1d2f62b43c2d60d6afdf0ddced00fdd7795878da40d11cb3acd575b57c937880"
+SSDT17 = "TEST:5c611a3db349eca1bb89e25a40429317964e973ec5d91c9f484b79a49cbcb5b8"
+SSDT18 = "TEST:c90f3c7556686dbf3b07b3401e0c959cf1401627f0f22444626609e0f59a25d3"
+SSDT19 = "TEST:b5e43c687ced0c4b590d3edf92525eb173fd0dfa1629dee3348be2d1538f9f04"
+SSDT20 = "TEST:ec564b94d8b9abb74a828ab65ef80b1c55524402107cb46825aa01efd3bd136f"
+SSDT21 = "TEST:dfbe79cb419e7d814f2b061034ca1b928ddda0454f41869be189e6392ae1cc0e"
+SSDT22 = "TEST:f99f4739f8a99fda076859d0db35fb37ba71049b149dc1e20b148fec75262d28"
+SSDT23 = "TEST:b1295c292079a9bdd78f82d22f0996c85eaa647a0f84007acdcc4325fb8c6054"
+SSDT24 = "TEST:db40a9b53b97c584dda89f049d6c2504df6ad0aa08e2c8d8cee376dfe2119549"
+SSDT25 = "TEST:a37efd764091229f795a698f66777e3a986a8395d63efd336bbf7fd3f1ff7378"

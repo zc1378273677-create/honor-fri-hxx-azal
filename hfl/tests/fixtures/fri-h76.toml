@@ -1,0 +1,12 @@
+# TEST ONLY：仅模拟同 DMI、不同 CPU 的误匹配反例。
+# 假定主板名也相同，不代表实测；没有该机型固件或支持配置。
+schema = 1
+simulation = true
+
+[machine]
+sys_vendor = "HONOR"
+product_name = "FRI-HXX"
+board_name = "FRI-HXX-PCB"
+product_sku = "C233"
+cpu_vendor = "AuthenticAMD"
+cpu_model = "AMD Ryzen 7 7840HS"

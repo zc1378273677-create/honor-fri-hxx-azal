@@ -1,0 +1,19 @@
+#!/usr/bin/python3 -I
+"""Restricted one-shot repair entry. No options and no working-tree imports."""
+import os
+import resource
+import sys
+
+uid = os.getenv('PKEXEC_UID', '')
+if (len(sys.argv) != 1 or os.getuid() or os.geteuid() or not uid.isdecimal()
+        or not 0 < int(uid) < 2**32 or sys.argv[0] != '/usr/libexec/hfl-repair'):
+    raise SystemExit(2)
+os.umask(0o077)
+os.chdir('/')
+os.environ.clear()
+os.environ.update(PATH='/usr/sbin:/usr/bin', LC_ALL='C')
+resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
+sys.path.insert(0, '/usr/bin/hfl')
+from hfl.repair import main
+
+raise SystemExit(main(int(uid)))

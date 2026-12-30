@@ -1,0 +1,4 @@
+# TEST ONLY: a flat snapshot. No host machine ID, archive or boot path.
+schema = 1
+simulation = true
+machine_id = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"

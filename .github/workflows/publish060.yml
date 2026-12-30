@@ -1,0 +1,57 @@
+name: Publish HFL v0.6.0
+on:
+  push:
+    tags: ['v0.6.0']
+permissions:
+  contents: read
+concurrency:
+  group: release-hfl-060
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'zc1378273677-create/honor-fri-hxx-azal'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            github-v0.6.0
+            hfl
+      - name: Check the reviewed bundle, app sources and offline tests
+        run: |
+          set -euo pipefail
+          python3 -I -B github-v0.6.0/verify.py
+          for suite in comparison dashboard repair stable; do
+            python3 -I -B -m unittest discover -s hfl/tests -t . -p "test_${suite}.py"
+          done
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          sparse-checkout: github-v0.6.0
+      - name: Stage only the six reviewed assets
+        working-directory: github-v0.6.0
+        run: |
+          set -euo pipefail
+          echo '70728c7df7d06987c6c8223bcd40db9787a03eecb66d85eea472f74f3405d0b4  HFL-0.6.0.zip' | sha256sum -c -
+          unzip -q -j HFL-0.6.0.zip 'HFL-0.6.0/hfl' 'HFL-0.6.0/*.rpm' 'HFL-0.6.0/*.json'
+          sha256sum --strict -c SHA256SUMS
+      - name: Create the first desktop release
+        working-directory: github-v0.6.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v0.6.0 --verify-tag --latest \
+            --title 'HFL v0.6.0 · 荣耀 X14 Linux 睡眠修复图形版' \
+            --notes-file RELEASE.md \
+            honor-fix-linux-0.6.0-10.fc45.noarch.rpm honor-fix-linux-0.6.0-10.fc45.src.rpm \
+            HFL-0.6.0.zip SHA256SUMS hfl hfl-0.6.0-vs-0.5.0.json

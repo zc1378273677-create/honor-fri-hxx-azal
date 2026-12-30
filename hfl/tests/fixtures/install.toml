@@ -1,0 +1,11 @@
+# TEST ONLY: missing everywhere on a new installation.
+schema = 1
+simulation = true
+stage = "install"
+kernel_cmdline = "root=UUID=11111111-2222-3333-4444-555555555555 ro rootflags=subvol=root rhgb quiet"
+grub_cmdline_linux = "rhgb quiet"
+grub_cmdline_linux_default = ""
+grub_newer = false
+tuned_params = ""
+tuned_initrd = ""
+early_initrd = ""

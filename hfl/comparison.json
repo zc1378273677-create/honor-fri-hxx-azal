@@ -1,0 +1,59 @@
+{
+  "baseline": "0.5.0",
+  "baseline_commit": "28f556ff856c292d6b599f5bbc1ee319270ef22c",
+  "baseline_sha256": "51e82c7486045c8f123779ad0ee8f173f7869f06b057bde11be951442397e055",
+  "bls": {
+    "changed_fields": [
+      "initrd",
+      "title"
+    ],
+    "early_archive": [
+      "/honor-050-7.3.10-300.fc45.x86_64.cpio",
+      "/hfl-7.3.10-300.fc45.x86_64.cpio"
+    ],
+    "missing_pt": [
+      "reject",
+      "requires_separate_consent"
+    ],
+    "relevant_args": [
+      "gpiolib_acpi.ignore_wake=AMDI0030:00@18",
+      "initcall_blacklist=tdx_enable",
+      "iommu=pt"
+    ],
+    "same_options": true,
+    "source": "fixture",
+    "target": "7.3.10-300.fc45.x86_64",
+    "title_suffix": [
+      "[HONOR 0.5.0 TDX GPIO18 FAN]",
+      "[HFL 0.6.0]"
+    ]
+  },
+  "can_write": false,
+  "mode": "offline-comparison",
+  "payload": {
+    "cpio": {
+      "identical": true,
+      "old_sha256": "81bde94b748996104777b6b6d457fdeb17f483264b64ef16b7e2f1a4021d7065",
+      "old_size": 71680,
+      "sha256": "81bde94b748996104777b6b6d457fdeb17f483264b64ef16b7e2f1a4021d7065",
+      "size": 71680
+    },
+    "dsdt": {
+      "identical": true,
+      "old_sha256": "a28d3d4d06ae50014f3a252c1c59fa59b45a21755f80a8bb4b92ec6f5c62b450",
+      "old_size": 70413,
+      "sha256": "a28d3d4d06ae50014f3a252c1c59fa59b45a21755f80a8bb4b92ec6f5c62b450",
+      "size": 70413
+    },
+    "fan": {
+      "identical": true,
+      "old_sha256": "3452d14c0b35fb5d41349d25074617b7b1bf71bddfa6c38ce301c9c31e80f679",
+      "old_size": 242,
+      "sha256": "3452d14c0b35fb5d41349d25074617b7b1bf71bddfa6c38ce301c9c31e80f679",
+      "size": 242
+    }
+  },
+  "profile": "FRI-H56",
+  "stock_tables": 27,
+  "version": "0.6.0"
+}

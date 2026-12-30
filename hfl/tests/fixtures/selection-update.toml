@@ -1,0 +1,19 @@
+# TEST ONLY: the new stock entry became the default. No boot success is implied.
+schema = 1
+simulation = true
+grub_enable_blscfg = true
+grub_default_saved = true
+grub_savedefault = false
+saved_entry = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.11-300.fc45.x86_64"
+next_entry = ""
+prev_saved_entry = ""
+tmp_saved_entry = ""
+blsdir = ""
+menu_auto_hide = ""
+grubby_default = ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.11-300.fc45.x86_64"]
+grubby_all = [
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.11-300.fc45.x86_64",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.10-300.fc45.x86_64",
+  "honor-050-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.10-300.fc45.x86_64",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-0-rescue",
+]

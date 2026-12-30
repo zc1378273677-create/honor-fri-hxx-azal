@@ -1,0 +1,25 @@
+.hfl-hero {
+  background: linear-gradient(118deg, #172d6a 0%, #244cab 51%, #2966d2 100%);
+  color: #fff;
+  border-radius: 18px;
+  padding: 0 18px 0 26px;
+}
+.hfl-hero .eyebrow { color: #b0e7ff; font-size: .9em; font-weight: 700; letter-spacing: .6px; }
+.hfl-hero .headline { font-size: 1.82em; font-weight: 800; }
+.hfl-hero .detail { color: #edf5ff; }
+.hfl-badge { border-radius: 99px; padding: 5px 11px; font-size: .91em; font-weight: 650;
+             background-color: color-mix(in srgb, currentColor 10%, transparent); }
+.hfl-symbol { border-radius: 11px; min-width: 36px; min-height: 36px;
+              color: var(--accent-color); background-color: color-mix(in srgb, var(--accent-bg-color) 11%, transparent); }
+.hfl-row row.header > box.header, row.hfl-row > box.header { min-height: 66px; }
+.hfl-row .subtitle { font-size: .96em; opacity: .72; }
+.hfl-metrics { padding: 17px 0; }
+.hfl-metrics > box + box { border-left: 1px solid var(--border-color); }
+.hfl-number { font-size: 1.42em; font-weight: 750; font-feature-settings: "tnum"; }
+.hfl-footer { padding: 6px 14px; border-top: 1px solid var(--border-color); }
+.hfl-footer .dim-label { font-size: .91em; }
+.hfl-brand { font-weight: 800; font-size: 1.15em; letter-spacing: .6px; }
+.hfl-comparison { padding: 20px 22px; }
+.hfl-table { padding: 0 16px; }
+.hfl-cell { padding: 7px 0; }
+.hfl-match { color: #102e5b; background: #8cfae1; border-radius: 99px; padding: 5px; }

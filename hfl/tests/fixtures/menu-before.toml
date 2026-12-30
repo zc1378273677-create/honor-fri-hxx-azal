@@ -1,0 +1,6 @@
+# TEST ONLY: replaces menu.toml in a disposable copy of fixtures/menu, before the update.
+schema = 1
+simulation = true
+machine_id = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+stable_entry = "honor-050-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-7.3.10-300.fc45.x86_64"
+stable_sha256 = "4d70b4f5bae5191f397441985e6aec733041b26481deb68c7b3de6224a81aacc"

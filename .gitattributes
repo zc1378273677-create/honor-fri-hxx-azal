@@ -1,0 +1,20 @@
+# Keep snapshots of the new HFL tree separate from historical experiments.
+# Does not change old commits or tags; use the tagged release assets to install.
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/AGENTS.md export-ignore
+/HANDOFF.md export-ignore
+/PROJECT_CONTEXT.md export-ignore
+/acpi-dump export-ignore
+/acpi-fan export-ignore
+/archive export-ignore
+/daily_probe.py export-ignore
+/firmware export-ignore
+/github-* export-ignore
+/honor-* export-ignore
+/maintenance export-ignore
+/offline export-ignore
+/readme export-ignore
+/records export-ignore
+/sleep_probe.py export-ignore

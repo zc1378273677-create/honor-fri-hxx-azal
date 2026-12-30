@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="320" viewBox="0 0 280 160" fill="none">
+  <defs>
+    <linearGradient id="lid" x2=".85" y2="1"><stop stop-color="#bceaff"/><stop offset="1" stop-color="#699aff"/></linearGradient>
+    <linearGradient id="glass" x1="0" x2=".85" y1="1" y2="0"><stop stop-color="#173b92"/><stop offset="1" stop-color="#14275b"/></linearGradient>
+    <linearGradient id="deck" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#e1f6ff"/><stop offset="1" stop-color="#80adfb"/></linearGradient>
+    <linearGradient id="pulse"><stop stop-color="#65ffdf" stop-opacity="0"/><stop offset=".32" stop-color="#65ffdf"/><stop offset=".79" stop-color="#8ef4ff"/><stop offset="1" stop-color="#8ef4ff" stop-opacity="0"/></linearGradient>
+    <path id="spark" d="M0-8Q1.3-1.3 7 0 1 1 0 8-1 1-7 0-1-1 0-8" fill="#dcfaff"/>
+  </defs>
+  <g stroke="#b2d8ff" opacity=".29" transform="rotate(-16 139 80)">
+    <ellipse cx="141" cy="78" rx="127" ry="45"/><ellipse cx="141" cy="78" rx="138" ry="55" stroke-dasharray="2 5"/>
+  </g>
+  <use href="#spark" x="47" y="46"/><use href="#spark" x="236" y="87"/>
+  <circle cx="61" cy="29" r="1.8" fill="#7cf2e7"/><circle cx="207" cy="23" r="2.4" fill="#89f9ee"/>
+  <ellipse cx="145" cy="134" rx="92" ry="8" fill="#091d63" opacity=".3"/>
+  <path d="M77 108V33Q77 27 83 27H198Q204 27 204 33V108" fill="url(#lid)" stroke="#c6e7ff"/>
+  <rect x="80" y="30" width="121" height="79" rx="4" fill="url(#glass)"/>
+  <path d="M139 43A20 20 0 1 0 162 69 23 23 0 0 1 139 43Z" fill="#e4fffd"/>
+  <use href="#spark" x="157" y="49"/><use href="#spark" transform="translate(168 40) scale(.43)"/>
+  <path d="M40 89H104L109 85 116 93 124 75 133 98 140 83 147 89H245" stroke="url(#pulse)" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M53 127V130Q55 135 62 135H219Q226 135 228 130V127" fill="#709af3"/>
+  <path d="M77 108H204L228 127Q228 130 224 130H57Q52 130 53 127Z" fill="url(#deck)"/>
+  <path d="M84 111H197L208 120H73Z" fill="#3562bf" opacity=".7"/>
+  <path d="M123 122H157L161 127H119Z" fill="#4170cf" opacity=".56"/>
+  <path d="M81 114H201M77 117H204" stroke="#aecdf9" stroke-width="1.2"/>
+</svg>

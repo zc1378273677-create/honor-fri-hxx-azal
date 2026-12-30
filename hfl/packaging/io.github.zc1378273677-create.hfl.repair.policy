@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <vendor>HFL</vendor>
+  <action id="io.github.zc1378273677-create.hfl.repair">
+    <description>Manage HFL repairs, DNF5 kernel retention and GRUB defaults</description>
+    <description xml:lang="zh_CN">管理 HFL 启动修补、DNF5 内核保留和 GRUB 默认项</description>
+    <message>Administrator authentication is required to view and change GRUB menu visibility and default entry or manage DNF5 kernel exclusions, HFL boot repairs, the HONOR 0.5.0 plugin and iommu=pt.</message>
+    <message xml:lang="zh_CN">需要管理员授权才能查看和设置 GRUB 菜单显示方式及默认启动项，或管理 DNF5 内核保留规则、启动修补、HONOR 0.5.0 插件和 iommu=pt。</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/hfl-repair</annotate>
+  </action>
+</policyconfig>

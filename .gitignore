@@ -1,0 +1,19 @@
+# Development products and host-specific evidence are never release inputs.
+__pycache__/
+*.py[cod]
+/hfl/dist/
+/.release*/
+/acpi-dump/
+/firmware/
+/offline/
+/archive/
+/records/
+*.log
+*.jsonl
+*.aml
+*.cpio
+*.dat
+*.rpm
+*.key
+*.pem
+.env

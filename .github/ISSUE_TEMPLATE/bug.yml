@@ -1,0 +1,31 @@
+name: HFL 使用问题
+description: 报告诊断、安装、睡眠或回退问题
+title: '[HFL] '
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴完整日志、命令行、机器 ID 或固件。启动异常请先手选原厂项，不要为复现问题反复修改引导。
+  - type: input
+    id: device
+    attributes:
+      label: 商品型号、处理器、BIOS 与 EC 版本
+      placeholder: '例如：FRI-H56 / 7640HS / 1.15'
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Fedora、内核及 HFL 版本
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 操作步骤、预期和实际现象
+      description: 请说明是新装、替换 0.5.0 还是升级。睡眠问题请注明接电状态。
+    validations:
+      required: true
+  - type: textarea
+    id: brief
+    attributes:
+      label: 弹窗编号或经检查的脱敏摘要（可选）

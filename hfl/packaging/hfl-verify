@@ -1,0 +1,11 @@
+#!/usr/bin/python3 -I
+"""Fixed, RPM-installed read-only helper. Never import from the caller's checkout."""
+import os
+import sys
+
+if len(sys.argv) != 1 or os.getuid() or os.geteuid():
+    raise SystemExit(2)
+sys.path.insert(0, '/usr/bin/hfl')
+from hfl.audit import main
+
+raise SystemExit(main())

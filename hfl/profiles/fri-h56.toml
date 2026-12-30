@@ -1,0 +1,28 @@
+# 荣耀 X14 锐龙版 2024，草案；不是安装或迁移授权。
+schema = 1
+id = "FRI-H56"
+fixes = ["scmd_azal", "hfn0_readonly", "gpio_ignore_wake", "skip_tdx", "iommu_pt"]
+wake_limit_seconds = 3
+
+[machine]
+sys_vendor = "HONOR"
+product_name = "FRI-HXX"
+board_name = "FRI-HXX-PCB"
+product_sku = "C233"
+cpu_vendor = "AuthenticAMD"
+cpu_model = "AMD Ryzen 5 7640HS"
+
+[firmware]
+bios_version = "1.15"
+ec_firmware_release = "1.15"
+ec_device = "PNP0C09:00"
+ec_path = '\_SB_.PCI0.LPC0.EC0_'
+gpio_driver = "amd_gpio"
+gpio_wake_pin = "AMDI0030:00@18"
+gpio_bridge_path = '\_SB_.PCI0.GPP6'
+gpio_device_path = '\_SB_.PCI0.GPP6.WLAN'
+
+[acpi]
+# 历史样本见 ../references.toml；本机已独立核对 27 张表摘要，不是部署白名单。
+dsdt_oem_revision = 2
+ssdt_count = 25
